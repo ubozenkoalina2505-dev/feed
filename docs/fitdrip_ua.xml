@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-12 03:39">
+<yml_catalog date="2026-12-13 03:40">
  <shop>
   <currencies>
    <currency id="UAH" rate="1"/>
@@ -502,7 +502,7 @@
     <price>899</price>
     <currencyId>UAH</currencyId>
     <categoryId>1056</categoryId>
-    <quantity_in_stock>139</quantity_in_stock>
+    <quantity_in_stock>137</quantity_in_stock>
     <picture>https://dsn.ua/content/images/31/97969971221972_+c293b5ae64.jpg</picture>
     <picture>https://dsn.ua/content/images/31/69776180747842_+b1fddf3a84.jpg</picture>
     <vendorCode>100-36-4627452-20</vendorCode>
@@ -562,12 +562,12 @@
     <param name="Категории">Winter Sale❄️|Сывороточный протеин</param>
     <param name="Штрихкод">5055534302941</param>
    </offer>
-   <offer id="4527" group_id="623452" available="true">
+   <offer id="4527" group_id="623452" available="">
     <url>https://dsn.ua/ru/myprotein/zinc-and-magnesium-270caps/</url>
     <price>1075</price>
     <currencyId>UAH</currencyId>
     <categoryId>1056</categoryId>
-    <quantity_in_stock>13</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
     <picture>https://dsn.ua/content/images/28/myproteinzinc-and-magnesium-270caps-69286636620297_+988067a339.jpg</picture>
     <picture>https://dsn.ua/content/images/28/myproteinzinc-and-magnesium-270caps-50295439567609_+ac19089528.png</picture>
     <vendorCode>100-34-1058491-20</vendorCode>
@@ -631,7 +631,7 @@
     <price>519</price>
     <currencyId>UAH</currencyId>
     <categoryId>1056</categoryId>
-    <quantity_in_stock>722</quantity_in_stock>
+    <quantity_in_stock>721</quantity_in_stock>
     <picture>https://dsn.ua/content/images/50/24553782282982_+768aaee1ae.png</picture>
     <picture>https://dsn.ua/content/images/50/myproteinomega-3-6-9-120-caps-78287029521553_+536328c7e1.png</picture>
     <vendorCode>100-78-7101714-20</vendorCode>
@@ -739,7 +739,7 @@
     <price>3153</price>
     <currencyId>UAH</currencyId>
     <categoryId>1056</categoryId>
-    <quantity_in_stock>27</quantity_in_stock>
+    <quantity_in_stock>26</quantity_in_stock>
     <picture>https://dsn.ua/content/images/42/35401473729713_+2d6e1bdb14.jpg</picture>
     <picture>https://dsn.ua/content/images/42/myproteinimpact-weight-gainer-v2-2500g-chocolate-smooth-71399199821565_+4a0d8e7146.png</picture>
     <vendorCode>100-25-4910437-20</vendorCode>
@@ -1464,7 +1464,7 @@
     <price>297</price>
     <currencyId>UAH</currencyId>
     <categoryId>1075</categoryId>
-    <quantity_in_stock>6</quantity_in_stock>
+    <quantity_in_stock>5</quantity_in_stock>
     <picture>https://dsn.ua/content/images/32/17481270149628_+0388175ced.jpg</picture>
     <picture>https://dsn.ua/content/images/32/stark-pharmstark-astaxanthin-5mg-30caps-67375784115005_+010b1a1752.png</picture>
     <vendorCode>100-20-2288932-20</vendorCode>
@@ -1926,12 +1926,12 @@
     <param name="Категории">Протеиновые батончики и печенье</param>
     <param name="Штрихкод">4820200890661</param>
    </offer>
-   <offer id="6021" group_id="2117452" available="true">
+   <offer id="6021" group_id="2117452" available="">
     <url>https://dsn.ua/ru/monsters/strong-max-80g-x-20sht-cocoa/</url>
     <price>1438</price>
     <currencyId>UAH</currencyId>
     <categoryId>1077</categoryId>
-    <quantity_in_stock>9</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
     <picture>https://dsn.ua/content/images/22/85846912923845_+fad8d31b12.png</picture>
     <picture>https://dsn.ua/content/images/22/monstersstrong-max-80g-x-20sht-cocoa-47153708902056_+33c0eb4310.png</picture>
     <vendorCode>100-76-8914391-20</vendorCode>
@@ -2228,7 +2228,7 @@
     <price>134</price>
     <currencyId>UAH</currencyId>
     <categoryId>1075</categoryId>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
     <picture>https://dsn.ua/content/images/19/86657611395042_+367c116530.jpg</picture>
     <picture>https://dsn.ua/content/images/19/stark-pharmstark-magnesium-b6-60-caps-80004746606945_+f275d23230.png</picture>
     <vendorCode>100-46-9106322-20</vendorCode>
@@ -2250,7 +2250,7 @@
     <price>385</price>
     <currencyId>UAH</currencyId>
     <categoryId>1075</categoryId>
-    <quantity_in_stock>4</quantity_in_stock>
+    <quantity_in_stock>3</quantity_in_stock>
     <picture>https://dsn.ua/content/images/20/17289240616888_+d979ea663d.jpg</picture>
     <picture>https://dsn.ua/content/images/20/stark-pharmstark-5-htp-60caps-77889857531583_+2885a9cae8.png</picture>
     <vendorCode>100-39-4871204-20</vendorCode>
@@ -2352,12 +2352,12 @@
     <param name="Категории">Winter Sale❄️|Гейнеры и углеводы</param>
     <param name="Штрихкод">5056104572399</param>
    </offer>
-   <offer id="6231" group_id="2327452" available="true">
+   <offer id="6231" group_id="2327452" available="">
     <url>https://dsn.ua/ru/monsters/-strong-max-80g-x-20sht-strawberry/</url>
     <price>1438</price>
     <currencyId>UAH</currencyId>
     <categoryId>1077</categoryId>
-    <quantity_in_stock>8</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
     <picture>https://dsn.ua/content/images/32/11420873300365_+5317380553.png</picture>
     <picture>https://dsn.ua/content/images/32/monsters-strong-max-80g-x-20sht-strawberry-79058618538829_+6ef69f6d3d.png</picture>
     <vendorCode>100-86-2384758-20</vendorCode>
@@ -2576,7 +2576,7 @@
     <price>7750</price>
     <currencyId>UAH</currencyId>
     <categoryId>1056</categoryId>
-    <quantity_in_stock>14</quantity_in_stock>
+    <quantity_in_stock>15</quantity_in_stock>
     <picture>https://dsn.ua/content/images/35/99814986105971_+590accf8a6.jpg</picture>
     <picture>https://dsn.ua/content/images/35/myproteinimpact-whey-isolate-2500g-natural-vanilla-26138284695193_+05c331818a.png</picture>
     <vendorCode>100-98-4224966-20</vendorCode>
@@ -2768,7 +2768,7 @@
     <price>1091</price>
     <currencyId>UAH</currencyId>
     <categoryId>1056</categoryId>
-    <quantity_in_stock>76</quantity_in_stock>
+    <quantity_in_stock>75</quantity_in_stock>
     <picture>https://dsn.ua/content/images/35/98016172947905_+5bdb897334.jpg</picture>
     <picture>https://dsn.ua/content/images/35/myproteinsoy-protein-isolate-1000g-unflavored-89672956776207_+e6d9333d6f.png</picture>
     <vendorCode>100-78-3435393-20</vendorCode>
@@ -2810,7 +2810,7 @@
     <price>939</price>
     <currencyId>UAH</currencyId>
     <categoryId>1056</categoryId>
-    <quantity_in_stock>256</quantity_in_stock>
+    <quantity_in_stock>257</quantity_in_stock>
     <picture>https://dsn.ua/content/images/3/68672989799367_+c42e7033a3.jpg</picture>
     <picture>https://dsn.ua/content/images/3/myproteinbcaa-2-1-1-essential-500g-watermelon-76865352391553_+cd196df17e.png</picture>
     <vendorCode>100-15-2517132-20</vendorCode>
@@ -2853,7 +2853,7 @@
     <price>583</price>
     <currencyId>UAH</currencyId>
     <categoryId>1073</categoryId>
-    <quantity_in_stock>445</quantity_in_stock>
+    <quantity_in_stock>444</quantity_in_stock>
     <picture>https://dsn.ua/content/images/30/90986999432869_+eebf41892a.jpeg</picture>
     <picture>https://dsn.ua/content/images/30/puritans-prideultra-man-50-plus-60-caplets-41592597659336_+d9471e6948.png</picture>
     <picture>https://dsn.ua/content/images/30/puritans-prideultra-man-50-plus-60-caplets-28745443716272_+695fcf0a00.png</picture>
@@ -3286,7 +3286,7 @@
     <price>960</price>
     <currencyId>UAH</currencyId>
     <categoryId>1083</categoryId>
-    <quantity_in_stock>20</quantity_in_stock>
+    <quantity_in_stock>19</quantity_in_stock>
     <picture>https://dsn.ua/content/images/25/32923275917663_+72767c0e70.jpeg</picture>
     <picture>https://dsn.ua/content/images/25/power-proprotein-bar-20x60g-cocoa-60536988626050_+e0a4adc8bc.png</picture>
     <vendorCode>100-30-0656063-20</vendorCode>
@@ -3374,7 +3374,7 @@
     <price>519</price>
     <currencyId>UAH</currencyId>
     <categoryId>1056</categoryId>
-    <quantity_in_stock>29</quantity_in_stock>
+    <quantity_in_stock>19</quantity_in_stock>
     <picture>https://dsn.ua/content/images/29/myproteinzinc-and-magnesium-800mg-90-caps-37351743452423_+16932dc29b.jpg</picture>
     <picture>https://dsn.ua/content/images/29/myproteinzinc-and-magnesium-800mg-90-caps-71874705145519_+d3e8be627e.png</picture>
     <vendorCode>100-27-0078752-20</vendorCode>
@@ -3566,12 +3566,12 @@
     <param name="Категории">Winter Sale❄️|Иммунитет|Витамин C</param>
     <param name="Штрихкод">087614011066</param>
    </offer>
-   <offer id="8017" group_id="4113452" available="true">
+   <offer id="8017" group_id="4113452" available="">
     <url>https://dsn.ua/ru/swanson/selenium-100mcg-200-caps/</url>
     <price>326</price>
     <currencyId>UAH</currencyId>
     <categoryId>1086</categoryId>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
     <picture>https://dsn.ua/content/images/18/swansonselenium-100mcg-200-caps-34794486001323_+f67b6e72f4.jpg</picture>
     <picture>https://dsn.ua/content/images/18/swansonselenium-100mcg-200-caps-28413480329513_+fc69b41d2a.png</picture>
     <vendorCode>100-44-4832354-20</vendorCode>
@@ -3593,7 +3593,7 @@
     <price>121</price>
     <currencyId>UAH</currencyId>
     <categoryId>1086</categoryId>
-    <quantity_in_stock>126</quantity_in_stock>
+    <quantity_in_stock>125</quantity_in_stock>
     <picture>https://dsn.ua/content/images/19/55674422473777_+4ff6c25607.png</picture>
     <picture>https://dsn.ua/content/images/19/swansonmelatonin-3-mg-60-caps-79718105129237_+c9874d499f.png</picture>
     <vendorCode>100-64-0969295-20</vendorCode>
@@ -3615,7 +3615,7 @@
     <price>203</price>
     <currencyId>UAH</currencyId>
     <categoryId>1086</categoryId>
-    <quantity_in_stock>105</quantity_in_stock>
+    <quantity_in_stock>104</quantity_in_stock>
     <picture>https://dsn.ua/content/images/20/96015597344236_+df816b1caa.png</picture>
     <picture>https://dsn.ua/content/images/20/swansonmelatonin-3-mg-120-caps-31863864261463_+6051ceea7a.png</picture>
     <vendorCode>100-51-9621563-20</vendorCode>
@@ -3681,7 +3681,7 @@
     <price>363</price>
     <currencyId>UAH</currencyId>
     <categoryId>1086</categoryId>
-    <quantity_in_stock>52</quantity_in_stock>
+    <quantity_in_stock>51</quantity_in_stock>
     <picture>https://dsn.ua/content/images/32/27991583555832_+56daea4e43.png</picture>
     <picture>https://dsn.ua/content/images/32/swansonvitamin-c-w-rose-hips-1000mg-90-caps-71603271880801_+65f294b773.png</picture>
     <vendorCode>100-66-6615636-20</vendorCode>
@@ -3725,7 +3725,7 @@
     <price>960</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>38</quantity_in_stock>
+    <quantity_in_stock>37</quantity_in_stock>
     <picture>https://dsn.ua/content/images/40/now-foods5-htp-100mg-120-vcaps-52815181794729_+e0220656b9.jpg</picture>
     <picture>https://dsn.ua/content/images/40/now-foods5-htp-100mg-120-vcaps-81526898355127_+3b4a7097ee.jpg</picture>
     <picture>https://dsn.ua/content/images/40/now-foods5-htp-100mg-120-vcaps-42358817513978_+1a1c23dc01.jpg</picture>
@@ -3935,7 +3935,7 @@
     <price>225</price>
     <currencyId>UAH</currencyId>
     <categoryId>1075</categoryId>
-    <quantity_in_stock>33</quantity_in_stock>
+    <quantity_in_stock>32</quantity_in_stock>
     <picture>https://dsn.ua/content/images/12/11356142617493_+88c1135496.jpg</picture>
     <picture>https://dsn.ua/content/images/12/stark-pharm-stark-vitamin-c-500mg-100tabs-23906200941560_+9362c889f9.png</picture>
     <vendorCode>100-78-3280612-20</vendorCode>
@@ -4263,7 +4263,7 @@
     <price>1074</price>
     <currencyId>UAH</currencyId>
     <categoryId>1078</categoryId>
-    <quantity_in_stock>163</quantity_in_stock>
+    <quantity_in_stock>162</quantity_in_stock>
     <picture>https://dsn.ua/content/images/23/nutrexvitadapt-90-caps-44286761547401_+4cce8bf546.jpg</picture>
     <picture>https://dsn.ua/content/images/23/nutrexvitadapt-90-caps-22292764215558_+617706669e.jpg</picture>
     <vendorCode>100-47-6050392-20</vendorCode>
@@ -4306,7 +4306,7 @@
     <price>191</price>
     <currencyId>UAH</currencyId>
     <categoryId>1086</categoryId>
-    <quantity_in_stock>1140</quantity_in_stock>
+    <quantity_in_stock>1118</quantity_in_stock>
     <picture>https://dsn.ua/content/images/45/swansonzinc-picolinate-22-mg-60-caps-66569338310336_+0b36953bdf.jpg</picture>
     <picture>https://dsn.ua/content/images/45/swansonzinc-picolinate-22-mg-60-caps-60793967228841_+0cecd6fcdd.png</picture>
     <vendorCode>100-98-2790940-20</vendorCode>
@@ -4438,7 +4438,7 @@
     <price>180</price>
     <currencyId>UAH</currencyId>
     <categoryId>1086</categoryId>
-    <quantity_in_stock>1004</quantity_in_stock>
+    <quantity_in_stock>1003</quantity_in_stock>
     <picture>https://dsn.ua/content/images/18/99903257814916_+d677706dc4.png</picture>
     <picture>https://dsn.ua/content/images/18/swansonchelated-selenium-complex-200-mcg-90-caps-33578917626387_+9e7a42ed02.png</picture>
     <vendorCode>100-36-4829190-20</vendorCode>
@@ -4570,7 +4570,7 @@
     <price>492</price>
     <currencyId>UAH</currencyId>
     <categoryId>1086</categoryId>
-    <quantity_in_stock>261</quantity_in_stock>
+    <quantity_in_stock>258</quantity_in_stock>
     <picture>https://dsn.ua/content/images/39/swansonmaca-500-mg-100-caps-73236183468067_+b30cad43c5.jpg</picture>
     <picture>https://dsn.ua/content/images/39/swansonmaca-500-mg-100-caps-78281729112466_+94c083cae3.png</picture>
     <vendorCode>100-97-7634284-20</vendorCode>
@@ -4790,7 +4790,7 @@
     <price>392</price>
     <currencyId>UAH</currencyId>
     <categoryId>1086</categoryId>
-    <quantity_in_stock>908</quantity_in_stock>
+    <quantity_in_stock>905</quantity_in_stock>
     <picture>https://dsn.ua/content/images/42/swansonashwagandha-450mg-100caps-78923070062510_+7c984b3661.jpg</picture>
     <picture>https://dsn.ua/content/images/42/37605687288386_+b66d9ff66c.jpg</picture>
     <vendorCode>100-93-4411784-20</vendorCode>
@@ -4878,7 +4878,7 @@
     <price>309</price>
     <currencyId>UAH</currencyId>
     <categoryId>1086</categoryId>
-    <quantity_in_stock>193</quantity_in_stock>
+    <quantity_in_stock>185</quantity_in_stock>
     <picture>https://dsn.ua/content/images/5/swansonl-arginine-500-mg-100-capsules-15503312328269_+9e3e632085.jpg</picture>
     <picture>https://dsn.ua/content/images/5/swansonl-arginine-500-mg-100-capsules-68477095047607_+b89d13ae2b.png</picture>
     <vendorCode>100-18-5230944-20</vendorCode>
@@ -4988,7 +4988,7 @@
     <price>420</price>
     <currencyId>UAH</currencyId>
     <categoryId>1086</categoryId>
-    <quantity_in_stock>71</quantity_in_stock>
+    <quantity_in_stock>70</quantity_in_stock>
     <picture>https://dsn.ua/content/images/27/swansonl-selenomethionine-100mcg-300cap-14373172983322_+71455108ad.jpg</picture>
     <picture>https://dsn.ua/content/images/27/swansonl-selenomethionine-100mcg-300cap-54841373710544_+4a06fdde4d.png</picture>
     <vendorCode>100-97-0313414-20</vendorCode>
@@ -5230,7 +5230,7 @@
     <price>276</price>
     <currencyId>UAH</currencyId>
     <categoryId>1086</categoryId>
-    <quantity_in_stock>26</quantity_in_stock>
+    <quantity_in_stock>25</quantity_in_stock>
     <picture>https://dsn.ua/content/images/12/swansonfull-spectrum-ginger-turmeric-60caps-91582200806744_+2fae2425f4.jpg</picture>
     <picture>https://dsn.ua/content/images/12/swansonfull-spectrum-ginger-turmeric-60caps-82287181461626_+ace66c335f.png</picture>
     <vendorCode>100-48-4968203-20</vendorCode>
@@ -5467,7 +5467,7 @@
     <price>166</price>
     <currencyId>UAH</currencyId>
     <categoryId>1086</categoryId>
-    <quantity_in_stock>1928</quantity_in_stock>
+    <quantity_in_stock>1916</quantity_in_stock>
     <picture>https://dsn.ua/content/images/9/swansontriple-magnesium-complex-400mg-30caps-79195923127301_+b4326e97e7.jpg</picture>
     <picture>https://dsn.ua/content/images/9/swansontriple-magnesium-complex-400mg-30caps-72264035195219_+be98de8a00.png</picture>
     <vendorCode>100-99-6035872-20</vendorCode>
@@ -5729,7 +5729,7 @@
     <price>773</price>
     <currencyId>UAH</currencyId>
     <categoryId>1088</categoryId>
-    <quantity_in_stock>42</quantity_in_stock>
+    <quantity_in_stock>38</quantity_in_stock>
     <picture>https://dsn.ua/content/images/10/solgarvitamin-c-wrose-hip-1000-mg-100-tab-21199274541760_+6e3d689c57.jpg</picture>
     <picture>https://dsn.ua/content/images/10/solgarvitamin-c-wrose-hip-1000-mg-100-tab-49376004659417_+e7d6189a1f.png</picture>
     <vendorCode>100-23-8776191-20</vendorCode>
@@ -5751,7 +5751,7 @@
     <price>554</price>
     <currencyId>UAH</currencyId>
     <categoryId>1088</categoryId>
-    <quantity_in_stock>160</quantity_in_stock>
+    <quantity_in_stock>152</quantity_in_stock>
     <picture>https://dsn.ua/content/images/22/solgarzinc-picolinate-22-mg-100-tab-27980747732813_+9a8ac88a1b.jpg</picture>
     <picture>https://dsn.ua/content/images/22/solgarzinc-picolinate-22-mg-100-tab-15528020145367_+850f79aff6.png</picture>
     <vendorCode>100-97-2438284-20</vendorCode>
@@ -5923,7 +5923,7 @@
     <price>291</price>
     <currencyId>UAH</currencyId>
     <categoryId>1086</categoryId>
-    <quantity_in_stock>318</quantity_in_stock>
+    <quantity_in_stock>315</quantity_in_stock>
     <picture>https://dsn.ua/content/images/45/98728997130210_+cc91ecda19.png</picture>
     <picture>https://dsn.ua/content/images/45/swansonlithium-orotate-5mg-60veg-caps-17583639176057_+670c1e6954.png</picture>
     <vendorCode>100-38-1833315-20</vendorCode>
@@ -6574,7 +6574,7 @@
     <price>343</price>
     <currencyId>UAH</currencyId>
     <categoryId>1086</categoryId>
-    <quantity_in_stock>59</quantity_in_stock>
+    <quantity_in_stock>57</quantity_in_stock>
     <picture>https://dsn.ua/content/images/20/37734935568584_+25eee61e34.png</picture>
     <picture>https://dsn.ua/content/images/20/swansonsaw-palmetto-540-mg-100-caps-76789833389034_+800578311e.png</picture>
     <vendorCode>100-22-3394158-20</vendorCode>
@@ -6596,7 +6596,7 @@
     <price>336</price>
     <currencyId>UAH</currencyId>
     <categoryId>1086</categoryId>
-    <quantity_in_stock>1599</quantity_in_stock>
+    <quantity_in_stock>1598</quantity_in_stock>
     <picture>https://dsn.ua/content/images/22/84145195103221_+1a5409d740.jpg</picture>
     <picture>https://dsn.ua/content/images/22/87309701151325_+529e166149.jpg</picture>
     <vendorCode>100-17-9652087-20</vendorCode>
@@ -6769,7 +6769,7 @@
     <price>390</price>
     <currencyId>UAH</currencyId>
     <categoryId>1086</categoryId>
-    <quantity_in_stock>46</quantity_in_stock>
+    <quantity_in_stock>45</quantity_in_stock>
     <picture>https://dsn.ua/content/images/38/61127008346433_+61309ad48c.png</picture>
     <picture>https://dsn.ua/content/images/38/swansonsacharomyces-boulardii-30-veg-caps-28554625994666_+56456da606.png</picture>
     <vendorCode>100-82-5867004-20</vendorCode>
@@ -6789,7 +6789,7 @@
     <price>278</price>
     <currencyId>UAH</currencyId>
     <categoryId>1086</categoryId>
-    <quantity_in_stock>230</quantity_in_stock>
+    <quantity_in_stock>231</quantity_in_stock>
     <picture>https://dsn.ua/content/images/39/50008668796991_+eabb128a9d.png</picture>
     <picture>https://dsn.ua/content/images/39/swansonp-5-p-40mg-60caps-70877562708893_+82ee514aa0.png</picture>
     <vendorCode>100-37-6227411-20</vendorCode>
@@ -6973,7 +6973,7 @@
     <price>429</price>
     <currencyId>UAH</currencyId>
     <categoryId>1078</categoryId>
-    <quantity_in_stock>164</quantity_in_stock>
+    <quantity_in_stock>161</quantity_in_stock>
     <picture>https://dsn.ua/content/images/14/nutrexcaffeine-60-caps-85310674435433_+663dfc88c8.jpg</picture>
     <picture>https://dsn.ua/content/images/14/nutrexcaffeine-60-caps-27784800442221_+b075735800.jpg</picture>
     <vendorCode>100-20-7729857-20</vendorCode>
@@ -7193,7 +7193,7 @@
     <price>1978</price>
     <currencyId>UAH</currencyId>
     <categoryId>1056</categoryId>
-    <quantity_in_stock>6</quantity_in_stock>
+    <quantity_in_stock>5</quantity_in_stock>
     <picture>https://dsn.ua/content/images/39/91094168633423_+a4fafd4523.jpg</picture>
     <picture>https://dsn.ua/content/images/39/myproteinsoy-protein-isolate-2500g-chocolate-smooth-27970114201966_+b2af0cdea4.png</picture>
     <vendorCode>100-62-5323300-20</vendorCode>
@@ -7254,7 +7254,7 @@
     <price>582</price>
     <currencyId>UAH</currencyId>
     <categoryId>1056</categoryId>
-    <quantity_in_stock>1624</quantity_in_stock>
+    <quantity_in_stock>1620</quantity_in_stock>
     <picture>https://dsn.ua/content/images/49/myproteinessential-omega-3-90caps-55680518848608_+9ae26a7f66.png</picture>
     <picture>https://dsn.ua/content/images/49/myproteinessential-omega-3-90caps-26260220718080_+fe436c933e.png</picture>
     <vendorCode>100-21-1521552-20</vendorCode>
@@ -7428,7 +7428,7 @@
     <price>768</price>
     <currencyId>UAH</currencyId>
     <categoryId>1083</categoryId>
-    <quantity_in_stock>104</quantity_in_stock>
+    <quantity_in_stock>103</quantity_in_stock>
     <picture>https://dsn.ua/content/images/18/88724606476258_+d16eeb604c.png</picture>
     <picture>https://dsn.ua/content/images/18/power-progainer-1000g-chocolate-24050303860479_+229a5f3a6c.png</picture>
     <vendorCode>100-17-3771294-20</vendorCode>
@@ -7731,7 +7731,7 @@
     <price>727</price>
     <currencyId>UAH</currencyId>
     <categoryId>1075</categoryId>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
     <picture>https://dsn.ua/content/images/41/58533925202323_+c0f9f1b16e.jpg</picture>
     <picture>https://dsn.ua/content/images/41/stark-pharmstark-citicoline-250mg-60caps-26090183690790_+9169edfcc6.png</picture>
     <vendorCode>100-79-8271861-20</vendorCode>
@@ -8075,7 +8075,7 @@
     <price>554</price>
     <currencyId>UAH</currencyId>
     <categoryId>1073</categoryId>
-    <quantity_in_stock>283</quantity_in_stock>
+    <quantity_in_stock>282</quantity_in_stock>
     <picture>https://dsn.ua/content/images/37/puritans-prideone-daily-womens-multivitamin-100-caps-36584546267734_+8cc43121d0.jpg</picture>
     <picture>https://dsn.ua/content/images/37/puritans-prideone-daily-womens-multivitamin-100-caps-88110379950350_+e29e3a5ff4.png</picture>
     <picture>https://dsn.ua/content/images/37/puritans-prideone-daily-womens-multivitamin-100-caps-79804380167721_+b7c1c13d65.png</picture>
@@ -8140,7 +8140,7 @@
     <price>592</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>2975</quantity_in_stock>
+    <quantity_in_stock>2973</quantity_in_stock>
     <picture>https://dsn.ua/content/images/23/now-foodszinc-picolinate-50mg-120-vcaps-50234959538830_+a9d742a106.jpg</picture>
     <picture>https://dsn.ua/content/images/23/now-foodszinc-picolinate-50mg-120-vcaps-25050413621056_+cf8294b346.jpg</picture>
     <picture>https://dsn.ua/content/images/23/now-foodszinc-picolinate-50mg-120-vcaps-34543546776505_+dc5bdaee1a.jpg</picture>
@@ -8319,7 +8319,7 @@
     <price>1108</price>
     <currencyId>UAH</currencyId>
     <categoryId>1073</categoryId>
-    <quantity_in_stock>102</quantity_in_stock>
+    <quantity_in_stock>101</quantity_in_stock>
     <picture>https://dsn.ua/content/images/18/puritans-prideultra-man-max-90caps-43379241671193_+c5aed18e19.jpg</picture>
     <picture>https://dsn.ua/content/images/18/puritans-prideultra-man-max-90caps-41924049457397_+7848536a7c.png</picture>
     <picture>https://dsn.ua/content/images/18/puritans-prideultra-man-max-90caps-98089030366679_+72f99d6a49.png</picture>
@@ -8655,7 +8655,7 @@
     <price>225</price>
     <currencyId>UAH</currencyId>
     <categoryId>1075</categoryId>
-    <quantity_in_stock>5</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
     <picture>https://dsn.ua/content/images/15/48532634723378_+7191898436.jpg</picture>
     <picture>https://dsn.ua/content/images/15/glycine-stark-250g-78981677067421_+9343421beb.png</picture>
     <vendorCode>100-95-5066787-20</vendorCode>
@@ -8963,7 +8963,7 @@
     <price>325</price>
     <currencyId>UAH</currencyId>
     <categoryId>1086</categoryId>
-    <quantity_in_stock>340</quantity_in_stock>
+    <quantity_in_stock>330</quantity_in_stock>
     <picture>https://dsn.ua/content/images/33/swansontribulus-fruit-500mg-90-cap-62463414785789_+5818999961.jpg</picture>
     <picture>https://dsn.ua/content/images/33/swansontribulus-fruit-500mg-90-cap-85960847490518_+902049df10.png</picture>
     <vendorCode>100-73-7061514-20</vendorCode>
@@ -9007,7 +9007,7 @@
     <price>232</price>
     <currencyId>UAH</currencyId>
     <categoryId>1086</categoryId>
-    <quantity_in_stock>60</quantity_in_stock>
+    <quantity_in_stock>58</quantity_in_stock>
     <picture>https://dsn.ua/content/images/35/swansoncoq10-10mg-100caps-17294208822223_+9fb498fe13.jpg</picture>
     <picture>https://dsn.ua/content/images/35/swansoncoq10-10mg-100caps-46171219702257_+b54ddad54c.png</picture>
     <vendorCode>100-71-9715688-20</vendorCode>
@@ -9183,7 +9183,7 @@
     <price>208</price>
     <currencyId>UAH</currencyId>
     <categoryId>1086</categoryId>
-    <quantity_in_stock>60</quantity_in_stock>
+    <quantity_in_stock>58</quantity_in_stock>
     <picture>https://dsn.ua/content/images/50/swansonvitamin-b12-500-mcg-100-caps-31423556831888_+30fd85ffcb.jpg</picture>
     <picture>https://dsn.ua/content/images/50/swansonvitamin-b12-500-mcg-100-caps-22295587519212_+3539d9233b.png</picture>
     <vendorCode>100-48-9928787-20</vendorCode>
@@ -9205,7 +9205,7 @@
     <price>405</price>
     <currencyId>UAH</currencyId>
     <categoryId>1086</categoryId>
-    <quantity_in_stock>192</quantity_in_stock>
+    <quantity_in_stock>190</quantity_in_stock>
     <picture>https://dsn.ua/content/images/1/swansonl-arginine-maximum-strenght-850mg-90caps-56372927973314_+2eae6e0155.jpg</picture>
     <picture>https://dsn.ua/content/images/1/swansonl-arginine-maximum-strenght-850mg-90caps-67415889164206_+ef2086aef1.png</picture>
     <vendorCode>100-48-7269021-20</vendorCode>
@@ -9293,7 +9293,7 @@
     <price>385</price>
     <currencyId>UAH</currencyId>
     <categoryId>1086</categoryId>
-    <quantity_in_stock>975</quantity_in_stock>
+    <quantity_in_stock>973</quantity_in_stock>
     <picture>https://dsn.ua/content/images/9/swansonboswellia-double-strength-800-mg-60-caps-90141506386012_+a5b4cd7b21.jpg</picture>
     <picture>https://dsn.ua/content/images/9/swansonboswellia-double-strength-800-mg-60-caps-95923233236122_+8e60a79283.png</picture>
     <vendorCode>100-35-0648434-20</vendorCode>
@@ -9380,7 +9380,7 @@
     <price>119</price>
     <currencyId>UAH</currencyId>
     <categoryId>1086</categoryId>
-    <quantity_in_stock>812</quantity_in_stock>
+    <quantity_in_stock>811</quantity_in_stock>
     <picture>https://dsn.ua/content/images/13/swansonvitamin-b-12-500mcg-30caps-59086397043345_+cd990ace5c.jpg</picture>
     <picture>https://dsn.ua/content/images/13/swansonvitamin-b-12-500mcg-30caps-39335480130629_+40be3b03ee.png</picture>
     <vendorCode>100-16-6846253-20</vendorCode>
@@ -9424,7 +9424,7 @@
     <price>574</price>
     <currencyId>UAH</currencyId>
     <categoryId>1086</categoryId>
-    <quantity_in_stock>32</quantity_in_stock>
+    <quantity_in_stock>31</quantity_in_stock>
     <picture>https://dsn.ua/content/images/15/swansonturmeric-720-mg-240-caps-99034311140950_+8f753b9c1c.jpg</picture>
     <picture>https://dsn.ua/content/images/15/swansonturmeric-720-mg-240-caps-22937455699038_+7c36da6448.png</picture>
     <vendorCode>100-14-2769848-20</vendorCode>
@@ -9468,7 +9468,7 @@
     <price>885</price>
     <currencyId>UAH</currencyId>
     <categoryId>1056</categoryId>
-    <quantity_in_stock>735</quantity_in_stock>
+    <quantity_in_stock>733</quantity_in_stock>
     <picture>https://dsn.ua/content/images/5/27723532591974_+c25b43da18.jpg</picture>
     <picture>https://dsn.ua/content/images/5/myproteincreatine-monohydrate-500g-88349595196653_+335b5dbfab.png</picture>
     <vendorCode>100-29-6332084-20</vendorCode>
@@ -9930,7 +9930,7 @@
     <price>465</price>
     <currencyId>UAH</currencyId>
     <categoryId>1073</categoryId>
-    <quantity_in_stock>821</quantity_in_stock>
+    <quantity_in_stock>822</quantity_in_stock>
     <picture>https://dsn.ua/content/images/31/puritan27s-pridezinc-for-acne-100-tab-73375697899997_+f5b5c104d2.jpg</picture>
     <picture>https://dsn.ua/content/images/31/puritan27s-pridezinc-for-acne-100-tab-90150660351723_+fd4c3906f1.png</picture>
     <vendorCode>100-34-1438512-20</vendorCode>
@@ -10552,7 +10552,7 @@
     <price>772</price>
     <currencyId>UAH</currencyId>
     <categoryId>1056</categoryId>
-    <quantity_in_stock>277</quantity_in_stock>
+    <quantity_in_stock>274</quantity_in_stock>
     <picture>https://dsn.ua/content/images/37/25732734740174_+ae28483529.jpg</picture>
     <picture>https://dsn.ua/content/images/37/myproteinalpha-men-120tabs-14213895535193_+061785d88c.jpg</picture>
     <vendorCode>2022-09-0971</vendorCode>
@@ -10639,7 +10639,7 @@
     <price>582</price>
     <currencyId>UAH</currencyId>
     <categoryId>1086</categoryId>
-    <quantity_in_stock>940</quantity_in_stock>
+    <quantity_in_stock>938</quantity_in_stock>
     <picture>https://dsn.ua/content/images/29/swansonturmeric-black-pepper-60veg-caps-89030279798375_+ca1ed5ec42.jpg</picture>
     <picture>https://dsn.ua/content/images/29/swansonturmeric-black-pepper-60veg-caps-61060061603262_+565d5d9001.png</picture>
     <vendorCode>2022-09-9907</vendorCode>
@@ -11546,7 +11546,7 @@
     <price>108</price>
     <currencyId>UAH</currencyId>
     <categoryId>1056</categoryId>
-    <quantity_in_stock>213</quantity_in_stock>
+    <quantity_in_stock>212</quantity_in_stock>
     <picture>https://dsn.ua/content/images/3/43508157790136_+f4bba1766c.jpg</picture>
     <picture>https://dsn.ua/content/images/3/myproteinimpact-whey-protein-25g-vanilla-78652672094789_+5d21125a25.png</picture>
     <vendorCode>2022-09-0899</vendorCode>
@@ -12419,7 +12419,7 @@
     <price>509</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>402</quantity_in_stock>
+    <quantity_in_stock>400</quantity_in_stock>
     <picture>https://dsn.ua/content/images/31/now-foodsvit-d-3-10000-iu-120-sgels-17919390400668_+36d3aa376f.jpg</picture>
     <picture>https://dsn.ua/content/images/31/now-foodsvit-d-3-10000-iu-120-sgels-56494079980747_+cf73f74a75.jpg</picture>
     <picture>https://dsn.ua/content/images/31/now-foodsvit-d-3-10000-iu-120-sgels-89712764057806_+06b975776b.jpg</picture>
@@ -12457,7 +12457,7 @@
     <price>887</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>293</quantity_in_stock>
+    <quantity_in_stock>291</quantity_in_stock>
     <picture>https://dsn.ua/content/images/33/now-foodsmega-d-3-mk-7-60-vcaps-95862524097668_+1abc63d8d1.jpg</picture>
     <picture>https://dsn.ua/content/images/33/now-foodsmega-d-3-mk-7-60-vcaps-90303177725789_+5c3b716ff3.jpg</picture>
     <picture>https://dsn.ua/content/images/33/now-foodsmega-d-3-mk-7-60-vcaps-67235468419879_+5ddb595d3f.jpg</picture>
@@ -12590,7 +12590,7 @@
     <price>296</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>11</quantity_in_stock>
+    <quantity_in_stock>12</quantity_in_stock>
     <picture>https://dsn.ua/content/images/40/now-foodsb-6-100mg-100-tabs-17531321651080_+6d05fc178c.jpg</picture>
     <picture>https://dsn.ua/content/images/40/now-foodsb-6-100mg-100-tabs-93933210413913_+63c780ccb6.jpg</picture>
     <picture>https://dsn.ua/content/images/40/now-foodsb-6-100mg-100-tabs-34094284848509_+bbfce3709a.jpg</picture>
@@ -12799,7 +12799,7 @@
     <price>518</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>784</quantity_in_stock>
+    <quantity_in_stock>783</quantity_in_stock>
     <picture>https://dsn.ua/content/images/4/now-foodsc-1000-100-vcaps-14916359303220_+889ff24022.jpg</picture>
     <picture>https://dsn.ua/content/images/4/now-foodsc-1000-100-vcaps-79549736703125_+29df2d01b0.jpg</picture>
     <picture>https://dsn.ua/content/images/4/now-foodsc-1000-100-vcaps-88753776517758_+f75628b277.jpg</picture>
@@ -13008,7 +13008,7 @@
     <price>691</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>56</quantity_in_stock>
+    <quantity_in_stock>55</quantity_in_stock>
     <picture>https://dsn.ua/content/images/15/now-foodscal-mag-stress-100-tabs-69821919992705_+4ac5310a05.jpg</picture>
     <picture>https://dsn.ua/content/images/15/now-foodscal-mag-stress-100-tabs-71516917937562_+a2c8e3dd2c.jpg</picture>
     <picture>https://dsn.ua/content/images/15/now-foodscal-mag-stress-100-tabs-66419527830519_+ac66e7be4d.jpg</picture>
@@ -13141,7 +13141,7 @@
     <price>760</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>90</quantity_in_stock>
+    <quantity_in_stock>89</quantity_in_stock>
     <picture>https://dsn.ua/content/images/22/now-foodsmagnesium-potassium-aspartate-120-vcaps-13846853748391_+55122e3706.jpg</picture>
     <picture>https://dsn.ua/content/images/22/now-foodsmagnesium-potassium-aspartate-120-vcaps-14985060190307_+3bb6297081.jpg</picture>
     <picture>https://dsn.ua/content/images/22/now-foodsmagnesium-potassium-aspartate-120-vcaps-21957798086586_+a760538d8a.jpg</picture>
@@ -13370,7 +13370,7 @@
     <price>297</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>16</quantity_in_stock>
+    <quantity_in_stock>21</quantity_in_stock>
     <picture>https://dsn.ua/content/images/35/now-foodszinc-50-mg-100-tabs-43249845155554_+c43ff7f60a.jpg</picture>
     <picture>https://dsn.ua/content/images/35/now-foodszinc-50-mg-100-tabs-45512238437243_+bba817e7e2.jpg</picture>
     <picture>https://dsn.ua/content/images/35/now-foodszinc-50-mg-100-tabs-90774914849793_+5936744133.jpg</picture>
@@ -13541,7 +13541,7 @@
     <price>449</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>2039</quantity_in_stock>
+    <quantity_in_stock>2034</quantity_in_stock>
     <picture>https://dsn.ua/content/images/44/now-foodsomega-3-1000mg-100-sgels-48525835485395_+545224fcbe.jpg</picture>
     <picture>https://dsn.ua/content/images/44/65791065852085_+123720d6a3.jpg</picture>
     <picture>https://dsn.ua/content/images/44/now-foodsomega-3-1000mg-100-sgels-65170432543262_+93a0cbc61e.jpg</picture>
@@ -13771,7 +13771,7 @@
     <price>553</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>47</quantity_in_stock>
+    <quantity_in_stock>45</quantity_in_stock>
     <picture>https://dsn.ua/content/images/8/now-foodsomega-3-6-9-1000-mg-100-sgels-56434107410118_+e0755208f2.jpg</picture>
     <picture>https://dsn.ua/content/images/8/now-foodsomega-3-6-9-1000-mg-100-sgels-96973226747230_+d1bc542fc5.jpg</picture>
     <picture>https://dsn.ua/content/images/8/now-foodsomega-3-6-9-1000-mg-100-sgels-33128728590271_+eb817088ab.jpg</picture>
@@ -14770,7 +14770,7 @@
     <price>361</price>
     <currencyId>UAH</currencyId>
     <categoryId>1086</categoryId>
-    <quantity_in_stock>472</quantity_in_stock>
+    <quantity_in_stock>471</quantity_in_stock>
     <picture>https://dsn.ua/content/images/45/swansonsulforaphane-from-broccoli-sprout-extract-400-mcg-60veg-caps-13724462889179_+d589c055c3.jpg</picture>
     <picture>https://dsn.ua/content/images/45/swansonsulforaphane-from-broccoli-sprout-extract-400-mcg-60veg-caps-77334709689803_+a169feb558.png</picture>
     <vendorCode>2022-10-0211</vendorCode>
@@ -14893,7 +14893,7 @@
     <price>293</price>
     <currencyId>UAH</currencyId>
     <categoryId>1086</categoryId>
-    <quantity_in_stock>73</quantity_in_stock>
+    <quantity_in_stock>72</quantity_in_stock>
     <picture>https://dsn.ua/content/images/50/swansonmelatonin-dual-release-3mg-60tabs-33962264062376_+3cea7bb792.jpg</picture>
     <picture>https://dsn.ua/content/images/50/swansonmelatonin-dual-release-3mg-60tabs-80596339870481_+332d3977b8.png</picture>
     <vendorCode>100-41-5548430-20</vendorCode>
@@ -14927,7 +14927,7 @@
     <price>513</price>
     <currencyId>UAH</currencyId>
     <categoryId>1086</categoryId>
-    <quantity_in_stock>334</quantity_in_stock>
+    <quantity_in_stock>333</quantity_in_stock>
     <picture>https://dsn.ua/content/images/5/swansonboswellia-400-mg-100caps-19224893029982_+fc1a0fdf26.jpg</picture>
     <picture>https://dsn.ua/content/images/5/swansonboswellia-400-mg-100caps-25911137827864_+ce438fd837.png</picture>
     <vendorCode>100-32-5900626-20</vendorCode>
@@ -14996,7 +14996,7 @@
     <price>774</price>
     <currencyId>UAH</currencyId>
     <categoryId>1097</categoryId>
-    <quantity_in_stock>67</quantity_in_stock>
+    <quantity_in_stock>68</quantity_in_stock>
     <picture>https://dsn.ua/content/images/40/vplabl-carnitine-concentrate-500-ml-tropical-fruit-25651408000952_+0b8f6cf41a.jpg</picture>
     <picture>https://dsn.ua/content/images/40/vplabl-carnitine-concentrate-500-ml-tropical-fruit-93418632320956_+c3d2406694.png</picture>
     <vendorCode>2022-10-0271</vendorCode>
@@ -15089,7 +15089,7 @@
     <price>781</price>
     <currencyId>UAH</currencyId>
     <categoryId>1097</categoryId>
-    <quantity_in_stock>773</quantity_in_stock>
+    <quantity_in_stock>772</quantity_in_stock>
     <picture>https://dsn.ua/content/images/45/vplabultra-mens-sport-multivitamin-90-caps-14738055925247_+2b05d4d09b.jpg</picture>
     <picture>https://dsn.ua/content/images/45/vplabultra-mens-sport-multivitamin-90-caps-33460132035931_+780af65999.png</picture>
     <picture>https://dsn.ua/content/images/45/vplabultra-mens-sport-multivitamin-90-caps-97341487696350_+597fe945f0.png</picture>
@@ -15126,7 +15126,7 @@
     <price>484</price>
     <currencyId>UAH</currencyId>
     <categoryId>1097</categoryId>
-    <quantity_in_stock>849</quantity_in_stock>
+    <quantity_in_stock>848</quantity_in_stock>
     <picture>https://dsn.ua/content/images/48/vplabstrong-omega-3-60-softgels-79061929951979_+8ce9669cce.jpg</picture>
     <picture>https://dsn.ua/content/images/48/vplabstrong-omega-3-60-softgels-14400664198925_+17f411162e.png</picture>
     <vendorCode>2022-10-0279</vendorCode>
@@ -15177,7 +15177,7 @@
     <price>750</price>
     <currencyId>UAH</currencyId>
     <categoryId>1097</categoryId>
-    <quantity_in_stock>178</quantity_in_stock>
+    <quantity_in_stock>177</quantity_in_stock>
     <picture>https://dsn.ua/content/images/1/vplabbeauty-collagen-peptides-150g-48117944351586_+b02fb90dc9.jpg</picture>
     <picture>https://dsn.ua/content/images/1/vplabbeauty-collagen-peptides-150g-12570691087705_+b2dd01350f.png</picture>
     <vendorCode>2022-10-0282</vendorCode>
@@ -15401,7 +15401,7 @@
     <price>304</price>
     <currencyId>UAH</currencyId>
     <categoryId>1097</categoryId>
-    <quantity_in_stock>40</quantity_in_stock>
+    <quantity_in_stock>36</quantity_in_stock>
     <picture>https://dsn.ua/content/images/26/vplabvitamin-d3-600iu-120-softgels-57527384232543_+6e9bf23d7b.jpg</picture>
     <picture>https://dsn.ua/content/images/26/vplabvitamin-d3-600iu-120-softgels-34161478180327_+1fa65ad704.png</picture>
     <vendorCode>2022-10-0307</vendorCode>
@@ -15469,7 +15469,7 @@
     <price>445</price>
     <currencyId>UAH</currencyId>
     <categoryId>1097</categoryId>
-    <quantity_in_stock>102</quantity_in_stock>
+    <quantity_in_stock>103</quantity_in_stock>
     <picture>https://dsn.ua/content/images/31/vplabvitamin-d3-60-gummies-53706147164237_+5b65828ffd.jpg</picture>
     <picture>https://dsn.ua/content/images/31/vplabvitamin-d3-60-gummies-26912974722158_+c38a8b4677.png</picture>
     <vendorCode>2022-10-0312</vendorCode>
@@ -16017,7 +16017,7 @@
     <price>1107</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>332</quantity_in_stock>
+    <quantity_in_stock>329</quantity_in_stock>
     <picture>https://dsn.ua/content/images/13/now-foodsmagnesium-glycinate-180-tabsid-79030872309193_+c27b380cc7.jpg</picture>
     <picture>https://dsn.ua/content/images/13/now-foodsmagnesium-glycinate-180-tabsid-66780042361168_+916bb28e83.jpg</picture>
     <picture>https://dsn.ua/content/images/13/now-foodsmagnesium-glycinate-180-tabsid-85134809609729_+523b4197bf.jpg</picture>
@@ -16072,7 +16072,7 @@
     <price>899</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>15</quantity_in_stock>
+    <quantity_in_stock>14</quantity_in_stock>
     <picture>https://dsn.ua/content/images/16/now-foodsl-carnitine-1000-mg-50-tabs-53852947374940_+47bda19a92.jpg</picture>
     <picture>https://dsn.ua/content/images/16/now-foodsl-carnitine-1000-mg-50-tabs-89359594531338_+e5fe68f1f0.png</picture>
     <vendorCode>2022-10-0417</vendorCode>
@@ -16248,7 +16248,7 @@
     <price>548</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>392</quantity_in_stock>
+    <quantity_in_stock>391</quantity_in_stock>
     <picture>https://dsn.ua/content/images/41/vitamin-k-2-100mcg-100-vcapsid-38834231206278_+595d7c5da9.jpg</picture>
     <picture>https://dsn.ua/content/images/41/vitamin-k-2-100mcg-100-vcapsid-86357392609754_+3855f29a0c.jpg</picture>
     <picture>https://dsn.ua/content/images/41/vitamin-k-2-100mcg-100-vcapsid-61665562003449_+7494226177.jpg</picture>
@@ -16682,12 +16682,12 @@
     <param name="Категории">Предтренировочные комплексы</param>
     <param name="Штрихкод">5999105908470</param>
    </offer>
-   <offer id="22234" group_id="19021452" available="true">
+   <offer id="22234" group_id="19021452" available="">
     <url>https://dsn.ua/ru/puritans-pride/vitamin-d3-50-mcg-2000-200-caps/</url>
     <price>524</price>
     <currencyId>UAH</currencyId>
     <categoryId>1073</categoryId>
-    <quantity_in_stock>4</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
     <picture>https://dsn.ua/content/images/35/puritans-pridevitamin-d3-50-mcg-2000-200-caps-80718554851638_+dd9337207a.jpg</picture>
     <picture>https://dsn.ua/content/images/35/puritans-pridevitamin-d3-50-mcg-2000-200-caps-35688551520437_+5c496dd4ac.png</picture>
     <vendorCode>100-60-3016885-20</vendorCode>
@@ -16896,7 +16896,7 @@
     <price>299</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>1559</quantity_in_stock>
+    <quantity_in_stock>1557</quantity_in_stock>
     <picture>https://dsn.ua/content/images/34/biotin-5000mcg-60-vcapsid-64443323974991_+c1a365a201.jpg</picture>
     <picture>https://dsn.ua/content/images/34/biotin-5000mcg-60-vcapsid-75262158462017_+a4f4173140.jpg</picture>
     <picture>https://dsn.ua/content/images/34/biotin-5000mcg-60-vcapsid-18184015961336_+3b5870c147.jpg</picture>
@@ -17122,7 +17122,7 @@
     <price>719</price>
     <currencyId>UAH</currencyId>
     <categoryId>1146</categoryId>
-    <quantity_in_stock>1608</quantity_in_stock>
+    <quantity_in_stock>1606</quantity_in_stock>
     <picture>https://dsn.ua/content/images/10/natures-waychlorofresh-90-softgels-15461690056047_+555998fbc7.jpg</picture>
     <picture>https://dsn.ua/content/images/10/natures-waychlorofresh-90-softgels-30439206210645_+5b4d722a10.jpg</picture>
     <vendorCode>2022-10-0611</vendorCode>
@@ -17139,7 +17139,7 @@
     <price>539</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>806</quantity_in_stock>
+    <quantity_in_stock>805</quantity_in_stock>
     <picture>https://dsn.ua/content/images/4/now-foodsbiotin-5000mcg-120-vcapsid-55499604169626_+0ce63bfd03.jpg</picture>
     <picture>https://dsn.ua/content/images/4/now-foodsbiotin-5000mcg-120-vcapsid-31681424516904_+9335950d9f.jpg</picture>
     <picture>https://dsn.ua/content/images/4/now-foodsbiotin-5000mcg-120-vcapsid-62315308382804_+407f7edadb.jpg</picture>
@@ -17686,7 +17686,7 @@
     <price>1229</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>23</quantity_in_stock>
+    <quantity_in_stock>20</quantity_in_stock>
     <picture>https://dsn.ua/content/images/48/now-foodstesto-jack-300-60-vcaps-67806379489874_+51e46d84e5.jpg</picture>
     <picture>https://dsn.ua/content/images/48/now-foodstesto-jack-300-60-vcaps-43593443121765_+b3a0857ab8.jpg</picture>
     <picture>https://dsn.ua/content/images/48/now-foodstesto-jack-300-60-vcaps-21690576541367_+49f0d2a56c.jpg</picture>
@@ -18323,7 +18323,7 @@
     <price>574</price>
     <currencyId>UAH</currencyId>
     <categoryId>1075</categoryId>
-    <quantity_in_stock>6</quantity_in_stock>
+    <quantity_in_stock>4</quantity_in_stock>
     <picture>https://dsn.ua/content/images/8/99664503445569_+39e8a48f2a.jpg</picture>
     <picture>https://dsn.ua/content/images/8/stark-pharmnatural-omega-3-180caps-78956925894576_+18e822e290.png</picture>
     <vendorCode>2022-10-0762</vendorCode>
@@ -18463,7 +18463,7 @@
     <price>310</price>
     <currencyId>UAH</currencyId>
     <categoryId>1075</categoryId>
-    <quantity_in_stock>83</quantity_in_stock>
+    <quantity_in_stock>81</quantity_in_stock>
     <picture>https://dsn.ua/content/images/3/amixmagnesium-b6-120caps-47604894693435_+754737a50a.jpg</picture>
     <picture>https://dsn.ua/content/images/3/amixmagnesium-b6-120caps-19556096275073_+61a714466a.jpg</picture>
     <vendorCode>2022-10-0932</vendorCode>
@@ -18686,7 +18686,7 @@
     <price>775</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>85</quantity_in_stock>
+    <quantity_in_stock>84</quantity_in_stock>
     <picture>https://dsn.ua/content/images/36/now-foodstribulus-1000mg-90tab-23611400471582_+7e1f515a2c.jpg</picture>
     <picture>https://dsn.ua/content/images/36/now-foodstribulus-1000mg-90tab-88802486449869_+b6a0ac2d4f.jpg</picture>
     <vendorCode>100-17-9883131-20</vendorCode>
@@ -18816,7 +18816,7 @@
     <price>830</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>167</quantity_in_stock>
+    <quantity_in_stock>166</quantity_in_stock>
     <picture>https://dsn.ua/content/images/44/now-foodsmagnesium-bisglycinate-powder-8-oz.-43135481357891_+c061941ca9.jpg</picture>
     <picture>https://dsn.ua/content/images/44/now-foodsmagnesium-bisglycinate-powder-8-oz.-18497543661221_+7d75cee2b1.jpg</picture>
     <picture>https://dsn.ua/content/images/44/now-foodsmagnesium-bisglycinate-powder-8-oz.-32237034220744_+9aca8eadff.jpg</picture>
@@ -19014,7 +19014,7 @@
     <price>732</price>
     <currencyId>UAH</currencyId>
     <categoryId>1154</categoryId>
-    <quantity_in_stock>120</quantity_in_stock>
+    <quantity_in_stock>119</quantity_in_stock>
     <picture>https://dsn.ua/content/images/15/57238373566110_+cf8653aff0.jpg</picture>
     <picture>https://dsn.ua/content/images/15/d3-k2-dropins-emulsion-gluten-free-drops-citrus-btl-glass-125mcg-2oz-25499599364268_+6df1b4daf8.png</picture>
     <vendorCode>2022-10-0998</vendorCode>
@@ -19116,7 +19116,7 @@
     <price>434</price>
     <currencyId>UAH</currencyId>
     <categoryId>1154</categoryId>
-    <quantity_in_stock>2658</quantity_in_stock>
+    <quantity_in_stock>2657</quantity_in_stock>
     <picture>https://dsn.ua/content/images/25/magnesium-citrate-tablet-btl-plastic-400mg-60ct-86497181172455_+6620effe30.jpg</picture>
     <picture>https://dsn.ua/content/images/25/magnesium-citrate-tablet-btl-plastic-400mg-60ct-94928286170973_+15cd41b766.png</picture>
     <vendorCode>2022-10-1008</vendorCode>
@@ -19150,7 +19150,7 @@
     <price>899</price>
     <currencyId>UAH</currencyId>
     <categoryId>1154</categoryId>
-    <quantity_in_stock>1522</quantity_in_stock>
+    <quantity_in_stock>1520</quantity_in_stock>
     <picture>https://dsn.ua/content/images/27/magnesium-taurate-plus-tablet-btl-plastic-90ct-80873026303612_+85e8a1cce4.jpg</picture>
     <picture>https://dsn.ua/content/images/27/magnesium-taurate-plus-tablet-btl-plastic-90ct-47080147544494_+a955f4f26c.jpg</picture>
     <vendorCode>2022-10-1010</vendorCode>
@@ -19201,7 +19201,7 @@
     <price>431</price>
     <currencyId>UAH</currencyId>
     <categoryId>1154</categoryId>
-    <quantity_in_stock>2151</quantity_in_stock>
+    <quantity_in_stock>2150</quantity_in_stock>
     <picture>https://dsn.ua/content/images/30/stress-b-magnesium-glycinate-veg-cap-btl-plastic-60ct-83166453680185_+244cdd869e.jpg</picture>
     <picture>https://dsn.ua/content/images/30/stress-b-magnesium-glycinate-veg-cap-btl-plastic-60ct-63709811391752_+aba24fbc57.png</picture>
     <vendorCode>2022-10-1013</vendorCode>
@@ -19306,7 +19306,7 @@
     <price>434</price>
     <currencyId>UAH</currencyId>
     <categoryId>1094</categoryId>
-    <quantity_in_stock>271</quantity_in_stock>
+    <quantity_in_stock>270</quantity_in_stock>
     <picture>https://dsn.ua/content/images/36/22018648310140_+11a8d75e80.jpg</picture>
     <picture>https://dsn.ua/content/images/36/vitex-berry-extract-veg-cap-btl-plastic-400mg-100ct-26098878255703_+dfa0104e4f.png</picture>
     <vendorCode>2022-10-1019</vendorCode>
@@ -19324,7 +19324,7 @@
     <price>511</price>
     <currencyId>UAH</currencyId>
     <categoryId>1094</categoryId>
-    <quantity_in_stock>174</quantity_in_stock>
+    <quantity_in_stock>173</quantity_in_stock>
     <picture>https://dsn.ua/content/images/37/28823424993257_+6927f43047.jpg</picture>
     <picture>https://dsn.ua/content/images/37/psyllium-husk-veg-cap-btl-plastic-525mg-100ct-73340976649642_+db81e36cc3.png</picture>
     <vendorCode>2022-10-1020</vendorCode>
@@ -19428,7 +19428,7 @@
     <price>639</price>
     <currencyId>UAH</currencyId>
     <categoryId>1094</categoryId>
-    <quantity_in_stock>98</quantity_in_stock>
+    <quantity_in_stock>97</quantity_in_stock>
     <picture>https://dsn.ua/content/images/43/magnesium-veg-cap-btl-plastic-200mg-100ct-44057560040641_+e89457c80f.jpg</picture>
     <picture>https://dsn.ua/content/images/43/magnesium-veg-cap-btl-plastic-200mg-100ct-68996972827179_+fd0888bfc6.png</picture>
     <vendorCode>2022-10-1026</vendorCode>
@@ -19479,7 +19479,7 @@
     <price>693</price>
     <currencyId>UAH</currencyId>
     <categoryId>1094</categoryId>
-    <quantity_in_stock>184</quantity_in_stock>
+    <quantity_in_stock>183</quantity_in_stock>
     <picture>https://dsn.ua/content/images/46/56013339238199_+9f4fcc365f.jpg</picture>
     <picture>https://dsn.ua/content/images/46/high-potency-betain-hcl-w-pepsin-veg-cap-btl-plastic-650mg-100ct-33048385279961_+d086fe8dd2.png</picture>
     <vendorCode>2022-10-1029</vendorCode>
@@ -19583,7 +19583,7 @@
     <price>804</price>
     <currencyId>UAH</currencyId>
     <categoryId>1094</categoryId>
-    <quantity_in_stock>1002</quantity_in_stock>
+    <quantity_in_stock>999</quantity_in_stock>
     <picture>https://dsn.ua/content/images/2/79412189929794_+816eeb52c6.jpg</picture>
     <picture>https://dsn.ua/content/images/2/vitamin-d3-k2-veg-cap-btl-plastic-5000iu-60ct-64172043472309_+cc16409a68.png</picture>
     <vendorCode>2022-10-1035</vendorCode>
@@ -19617,7 +19617,7 @@
     <price>1177</price>
     <currencyId>UAH</currencyId>
     <categoryId>1094</categoryId>
-    <quantity_in_stock>1941</quantity_in_stock>
+    <quantity_in_stock>1940</quantity_in_stock>
     <picture>https://dsn.ua/content/images/4/40245723658941_+6b69090e57.jpg</picture>
     <picture>https://dsn.ua/content/images/4/berberine-500-veg-cap-btl-plastic-500mg-60ct-98293299838744_+eae8ba6f2d.png</picture>
     <vendorCode>2022-10-1037</vendorCode>
@@ -19635,7 +19635,7 @@
     <price>1481</price>
     <currencyId>UAH</currencyId>
     <categoryId>1094</categoryId>
-    <quantity_in_stock>720</quantity_in_stock>
+    <quantity_in_stock>719</quantity_in_stock>
     <picture>https://dsn.ua/content/images/5/31175671412299_+7f3fe75fb4.jpg</picture>
     <picture>https://dsn.ua/content/images/5/vitamin-d-3-k-2-veg-cap-btl-plastic-120ct-72492356578664_+e24bd9202a.png</picture>
     <vendorCode>2022-10-1038</vendorCode>
@@ -19652,7 +19652,7 @@
     <price>654</price>
     <currencyId>UAH</currencyId>
     <categoryId>1146</categoryId>
-    <quantity_in_stock>49</quantity_in_stock>
+    <quantity_in_stock>50</quantity_in_stock>
     <picture>https://dsn.ua/content/images/7/calcium-d3-gummy-60-ct-hfs-86495265796755_+b413401983.jpg</picture>
     <picture>https://dsn.ua/content/images/7/calcium-d3-gummy-60-ct-hfs-93559298530367_+343cda7310.jpg</picture>
     <vendorCode>2022-10-1039</vendorCode>
@@ -20643,7 +20643,7 @@
     <price>657</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>923</quantity_in_stock>
+    <quantity_in_stock>922</quantity_in_stock>
     <picture>https://dsn.ua/content/images/43/65587175420715_+3023d8ce86.jpg</picture>
     <picture>https://dsn.ua/content/images/43/now-foodsmagnesium-citrate-120-caps-41031447122091_+79e707b3b9.jpg</picture>
     <picture>https://dsn.ua/content/images/43/now-foodsmagnesium-citrate-120-caps-59522981801435_+112b7da0c9.jpg</picture>
@@ -21815,7 +21815,7 @@
     <price>1249</price>
     <currencyId>UAH</currencyId>
     <categoryId>1088</categoryId>
-    <quantity_in_stock>386</quantity_in_stock>
+    <quantity_in_stock>382</quantity_in_stock>
     <picture>https://dsn.ua/content/images/32/21620391773728_+72d9063517.jpg</picture>
     <picture>https://dsn.ua/content/images/32/skin-nails-hair-advanced-msm-120-tabs-14597932883500_+0bd5b075b7.png</picture>
     <vendorCode>2022-10-2419</vendorCode>
@@ -21832,7 +21832,7 @@
     <price>94</price>
     <currencyId>UAH</currencyId>
     <categoryId>1083</categoryId>
-    <quantity_in_stock>152</quantity_in_stock>
+    <quantity_in_stock>151</quantity_in_stock>
     <picture>https://dsn.ua/content/images/33/power-profitnes-jam-sugar-free-l-carnitine-200g-rapsberry-88669097152123_+29af16ac00.jpg</picture>
     <picture>https://dsn.ua/content/images/33/power-profitnes-jam-sugar-free-l-carnitine-200g-rapsberry-22759943932088_+34179fd185.png</picture>
     <vendorCode>2022-10-2420</vendorCode>
@@ -21900,7 +21900,7 @@
     <price>1023</price>
     <currencyId>UAH</currencyId>
     <categoryId>1154</categoryId>
-    <quantity_in_stock>724</quantity_in_stock>
+    <quantity_in_stock>722</quantity_in_stock>
     <picture>https://dsn.ua/content/images/5/kalmagnesium-bisglycinate-350-160-veg-caps-21904526785781_+a9abe91d6a.jpg</picture>
     <picture>https://dsn.ua/content/images/5/kalmagnesium-bisglycinate-350-160-veg-caps-46594988132583_+12508d6926.jpg</picture>
     <vendorCode>2022-10-2441</vendorCode>
@@ -21917,7 +21917,7 @@
     <price>691</price>
     <currencyId>UAH</currencyId>
     <categoryId>1154</categoryId>
-    <quantity_in_stock>924</quantity_in_stock>
+    <quantity_in_stock>922</quantity_in_stock>
     <picture>https://dsn.ua/content/images/7/kalmagnesium-malate-400mg-90-tabs-21124482176019_+43ba916865.jpg</picture>
     <picture>https://dsn.ua/content/images/7/kalmagnesium-malate-400mg-90-tabs-33700996607253_+9776311e42.png</picture>
     <vendorCode>2022-10-2443</vendorCode>
@@ -21968,7 +21968,7 @@
     <price>484</price>
     <currencyId>UAH</currencyId>
     <categoryId>1094</categoryId>
-    <quantity_in_stock>77</quantity_in_stock>
+    <quantity_in_stock>76</quantity_in_stock>
     <picture>https://dsn.ua/content/images/10/solarayguaranteed-potency-yohimbe-bark-extract-60-caps-98121069396958_+9ff9864dd8.jpg</picture>
     <picture>https://dsn.ua/content/images/10/solarayguaranteed-potency-yohimbe-bark-extract-60-caps-52364720258678_+3fd566a259.png</picture>
     <vendorCode>2022-10-2446</vendorCode>
@@ -22003,7 +22003,7 @@
     <price>383</price>
     <currencyId>UAH</currencyId>
     <categoryId>1094</categoryId>
-    <quantity_in_stock>7</quantity_in_stock>
+    <quantity_in_stock>6</quantity_in_stock>
     <picture>https://dsn.ua/content/images/12/solarayzinc-citrate-50mg-60-vcaps-38425943352519_+301dad2985.jpg</picture>
     <picture>https://dsn.ua/content/images/12/solarayzinc-citrate-50mg-60-vcaps-51510429210444_+f03fceaf5e.png</picture>
     <vendorCode>2022-10-2448</vendorCode>
@@ -22037,7 +22037,7 @@
     <price>1527</price>
     <currencyId>UAH</currencyId>
     <categoryId>1094</categoryId>
-    <quantity_in_stock>589</quantity_in_stock>
+    <quantity_in_stock>585</quantity_in_stock>
     <picture>https://dsn.ua/content/images/15/solaraymagnesium-glycinate-350mg-240-vcaps-44847791202191_+60827f49fe.jpg</picture>
     <picture>https://dsn.ua/content/images/15/solaraymagnesium-glycinate-350mg-240-vcaps-73403086461734_+c385ec9c67.png</picture>
     <vendorCode>2022-10-2451</vendorCode>
@@ -22355,7 +22355,7 @@
     <price>1679</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>12</quantity_in_stock>
+    <quantity_in_stock>11</quantity_in_stock>
     <picture>https://dsn.ua/content/images/25/now-foodscarnitine-tartrate-1000mg-100-tabs-60899609322343_+12423bf0a3.jpg</picture>
     <picture>https://dsn.ua/content/images/25/now-foodscarnitine-tartrate-1000mg-100-tabs-83693730498102_+c67ad31361.jpg</picture>
     <picture>https://dsn.ua/content/images/25/now-foodscarnitine-tartrate-1000mg-100-tabs-46673097197755_+3de1d28f0c.jpg</picture>
@@ -23397,7 +23397,7 @@
     <price>691</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>46</quantity_in_stock>
+    <quantity_in_stock>44</quantity_in_stock>
     <picture>https://dsn.ua/content/images/48/now-foodsplant-enzymes-120-vcaps-94308735042448_+31caea308a.jpg</picture>
     <picture>https://dsn.ua/content/images/48/now-foodsplant-enzymes-120-vcaps-66321920935942_+585fbba104.jpg</picture>
     <picture>https://dsn.ua/content/images/48/now-foodsplant-enzymes-120-vcaps-53649382597742_+bb268faa8e.jpg</picture>
@@ -24636,7 +24636,7 @@
     <price>558</price>
     <currencyId>UAH</currencyId>
     <categoryId>1181</categoryId>
-    <quantity_in_stock>2371</quantity_in_stock>
+    <quantity_in_stock>2369</quantity_in_stock>
     <picture>https://dsn.ua/content/images/14/natures-plushema-plex-30-tabs-68831141991837_+43bc68f9a5.jpg</picture>
     <picture>https://dsn.ua/content/images/14/natures-plushema-plex-30-tabs-63365052132369_+2dd228f290.jpg</picture>
     <vendorCode>2022-10-2841</vendorCode>
@@ -24653,7 +24653,7 @@
     <price>673</price>
     <currencyId>UAH</currencyId>
     <categoryId>1181</categoryId>
-    <quantity_in_stock>444</quantity_in_stock>
+    <quantity_in_stock>443</quantity_in_stock>
     <picture>https://dsn.ua/content/images/15/natures-plushema-plex-60-vcaps-37813060145693_+e15b925680.jpg</picture>
     <picture>https://dsn.ua/content/images/15/natures-plushema-plex-60-vcaps-61799002327090_+8503292c42.jpg</picture>
     <vendorCode>2022-10-2842</vendorCode>
@@ -24704,7 +24704,7 @@
     <price>711</price>
     <currencyId>UAH</currencyId>
     <categoryId>1181</categoryId>
-    <quantity_in_stock>127</quantity_in_stock>
+    <quantity_in_stock>126</quantity_in_stock>
     <picture>https://dsn.ua/content/images/19/gold-assorted-chewable-60-tabs-38885014343885_+ff66615b82.jpg</picture>
     <picture>https://dsn.ua/content/images/19/gold-assorted-chewable-60-tabs-86969797472413_+918dccc2d0.jpg</picture>
     <vendorCode>2022-10-2846</vendorCode>
@@ -24721,7 +24721,7 @@
     <price>1273</price>
     <currencyId>UAH</currencyId>
     <categoryId>1181</categoryId>
-    <quantity_in_stock>206</quantity_in_stock>
+    <quantity_in_stock>203</quantity_in_stock>
     <picture>https://dsn.ua/content/images/20/natures-plusgold-assorted-chewable-120-tabs-19004892068336_+a8f5873e82.jpg</picture>
     <picture>https://dsn.ua/content/images/20/natures-plusgold-assorted-chewable-120-tabs-30050350314337_+9902455ec8.jpg</picture>
     <vendorCode>2022-10-2847</vendorCode>
@@ -24891,7 +24891,7 @@
     <price>598</price>
     <currencyId>UAH</currencyId>
     <categoryId>1181</categoryId>
-    <quantity_in_stock>470</quantity_in_stock>
+    <quantity_in_stock>469</quantity_in_stock>
     <picture>https://dsn.ua/content/images/34/99656576196800_+40ad3cad3f.jpg</picture>
     <picture>https://dsn.ua/content/images/34/natures-pluscalcium-chewable-90-tabs-53724166092546_+a1439d184b.jpg</picture>
     <vendorCode>2022-10-2862</vendorCode>
@@ -24976,7 +24976,7 @@
     <price>546</price>
     <currencyId>UAH</currencyId>
     <categoryId>1181</categoryId>
-    <quantity_in_stock>1794</quantity_in_stock>
+    <quantity_in_stock>1782</quantity_in_stock>
     <picture>https://dsn.ua/content/images/39/31148346642576_+404aeb3f41.jpg</picture>
     <picture>https://dsn.ua/content/images/39/natures-plushema-plex-30-tabs-6-pack-26418747709586_+627204d56d.jpg</picture>
     <vendorCode>2022-10-2868</vendorCode>
@@ -25010,7 +25010,7 @@
     <price>973</price>
     <currencyId>UAH</currencyId>
     <categoryId>1181</categoryId>
-    <quantity_in_stock>171</quantity_in_stock>
+    <quantity_in_stock>169</quantity_in_stock>
     <picture>https://dsn.ua/content/images/41/natures-pluspower-teen-his-chewable-60-tabs-24856274680739_+87bea05bfc.jpg</picture>
     <picture>https://dsn.ua/content/images/41/natures-pluspower-teen-his-chewable-60-tabs-37865926483402_+58b50956b1.jpg</picture>
     <vendorCode>2022-10-2864</vendorCode>
@@ -25274,7 +25274,7 @@
     <price>1202</price>
     <currencyId>UAH</currencyId>
     <categoryId>1088</categoryId>
-    <quantity_in_stock>1167</quantity_in_stock>
+    <quantity_in_stock>1149</quantity_in_stock>
     <picture>https://dsn.ua/content/images/4/triple-strength-omega-3-950-mg-50-softgels-82605159346285_+b20356f300.jpg</picture>
     <picture>https://dsn.ua/content/images/4/triple-strength-omega-3-950-mg-50-softgels-78321877312849_+b156eb38ef.png</picture>
     <vendorCode>2022-10-2998</vendorCode>
@@ -25291,7 +25291,7 @@
     <price>2019</price>
     <currencyId>UAH</currencyId>
     <categoryId>1088</categoryId>
-    <quantity_in_stock>449</quantity_in_stock>
+    <quantity_in_stock>434</quantity_in_stock>
     <picture>https://dsn.ua/content/images/5/triple-strength-omega-3-950-mg-100-softgels-55514252729195_+0bfb161146.jpg</picture>
     <picture>https://dsn.ua/content/images/5/triple-strength-omega-3-950-mg-100-softgels-15171731536632_+0f73d80aaa.png</picture>
     <vendorCode>2022-10-2999</vendorCode>
@@ -25325,7 +25325,7 @@
     <price>604</price>
     <currencyId>UAH</currencyId>
     <categoryId>1057</categoryId>
-    <quantity_in_stock>141</quantity_in_stock>
+    <quantity_in_stock>143</quantity_in_stock>
     <picture>https://dsn.ua/content/images/47/sodium-ascorbate-powder-227g-66507287661171_+49af883a28.jpg</picture>
     <picture>https://dsn.ua/content/images/47/sodium-ascorbate-powder-227g-60516528105011_+203ccf3873.jpg</picture>
     <vendorCode>2022-10-3005</vendorCode>
@@ -25393,7 +25393,7 @@
     <price>653</price>
     <currencyId>UAH</currencyId>
     <categoryId>1057</categoryId>
-    <quantity_in_stock>287</quantity_in_stock>
+    <quantity_in_stock>286</quantity_in_stock>
     <picture>https://dsn.ua/content/images/5/gse-liquid-concentrate-59-ml-97191242751032_+9f5d6cf491.jpg</picture>
     <picture>https://dsn.ua/content/images/5/gse-liquid-concentrate-59-ml-32305659592179_+1f9e920a27.jpg</picture>
     <vendorCode>2022-10-3009</vendorCode>
@@ -25462,7 +25462,7 @@
     <price>1557</price>
     <currencyId>UAH</currencyId>
     <categoryId>1168</categoryId>
-    <quantity_in_stock>365</quantity_in_stock>
+    <quantity_in_stock>353</quantity_in_stock>
     <picture>https://dsn.ua/content/images/46/ultra-mag-magnesium-complex-240-tabs-38842561337196_+7089fb4700.jpg</picture>
     <picture>https://dsn.ua/content/images/46/ultra-mag-magnesium-complex-240-tabs-49969937016251_+977d6c242a.jpg</picture>
     <picture>https://dsn.ua/content/images/46/ultra-mag-magnesium-complex-240-tabs-68989312005042_+7d3aabc291.jpg</picture>
@@ -25480,7 +25480,7 @@
     <price>834</price>
     <currencyId>UAH</currencyId>
     <categoryId>1168</categoryId>
-    <quantity_in_stock>4070</quantity_in_stock>
+    <quantity_in_stock>3986</quantity_in_stock>
     <picture>https://dsn.ua/content/images/47/ultra-mag-magnesium-complex-120-tabs-84864895998314_+9ad9d8b9f2.jpg</picture>
     <picture>https://dsn.ua/content/images/47/ultra-mag-magnesium-complex-120-tabs-44243072082070_+59bfb4f30c.jpg</picture>
     <picture>https://dsn.ua/content/images/47/ultra-mag-magnesium-complex-120-tabs-15100249775994_+40d6e88c4f.jpg</picture>
@@ -25942,7 +25942,7 @@
     <price>2077</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>243</quantity_in_stock>
+    <quantity_in_stock>241</quantity_in_stock>
     <picture>https://dsn.ua/content/images/50/ultra-omega-3-fo-500-250-fish-gelatin-180-softgels-74659616920036_+317e0f2de2.jpg</picture>
     <picture>https://dsn.ua/content/images/50/ultra-omega-3-fo-500-250-fish-gelatin-180-softgels-80574236973841_+5a5a1a352a.jpg</picture>
     <picture>https://dsn.ua/content/images/50/ultra-omega-3-fo-500-250-fish-gelatin-180-softgels-35078032683686_+657c7e0675.jpg</picture>
@@ -27383,7 +27383,7 @@
     <price>1490</price>
     <currencyId>UAH</currencyId>
     <categoryId>1097</categoryId>
-    <quantity_in_stock>236</quantity_in_stock>
+    <quantity_in_stock>235</quantity_in_stock>
     <picture>https://dsn.ua/content/images/2/ultra-mens-sport-multivitamin-180-caps-44283102044227_+0a9b4a47a8.jpg</picture>
     <picture>https://dsn.ua/content/images/2/ultra-mens-sport-multivitamin-180-caps-37667049023309_+3bbe60fc9c.jpg</picture>
     <vendorCode>2022-10-1447</vendorCode>
@@ -27662,7 +27662,7 @@
     <price>611</price>
     <currencyId>UAH</currencyId>
     <categoryId>1088</categoryId>
-    <quantity_in_stock>647</quantity_in_stock>
+    <quantity_in_stock>633</quantity_in_stock>
     <picture>https://dsn.ua/content/images/21/gentle-iron-90-vegetable-capsules-37046430218337_+87b6346c30.jpg</picture>
     <picture>https://dsn.ua/content/images/21/gentle-iron-90-vegetable-capsules-80767882649819_+ab06e1e65c.jpg</picture>
     <vendorCode>2022-10-1529</vendorCode>
@@ -27714,7 +27714,7 @@
     <price>906</price>
     <currencyId>UAH</currencyId>
     <categoryId>1088</categoryId>
-    <quantity_in_stock>765</quantity_in_stock>
+    <quantity_in_stock>752</quantity_in_stock>
     <picture>https://dsn.ua/content/images/28/magnesium-citrate-120-tabe-52669686763775_+eeb417f3b6.jpg</picture>
     <picture>https://dsn.ua/content/images/28/magnesium-citrate-120-tabe-55206022489028_+1130cbe3c2.png</picture>
     <vendorCode>2022-10-1534</vendorCode>
@@ -27731,7 +27731,7 @@
     <price>730</price>
     <currencyId>UAH</currencyId>
     <categoryId>1088</categoryId>
-    <quantity_in_stock>1375</quantity_in_stock>
+    <quantity_in_stock>1363</quantity_in_stock>
     <picture>https://dsn.ua/content/images/29/skin-nails-hair-60-tablets-13190098412827_+47ece32557.jpg</picture>
     <picture>https://dsn.ua/content/images/29/skin-nails-hair-60-tablets-63447967979029_+11566c86d0.png</picture>
     <vendorCode>100-68-6954110-20</vendorCode>
@@ -28326,7 +28326,7 @@
     <price>760</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>6</quantity_in_stock>
+    <quantity_in_stock>5</quantity_in_stock>
     <picture>https://dsn.ua/content/images/10/panax-ginseng-500mg-100-vcaps-11397179289157_+0593d03187.jpg</picture>
     <picture>https://dsn.ua/content/images/10/panax-ginseng-500mg-100-vcaps-26327714078444_+97feb9b7d9.jpg</picture>
     <picture>https://dsn.ua/content/images/10/panax-ginseng-500mg-100-vcaps-16568174029222_+0a00d54cc1.jpg</picture>
@@ -28469,7 +28469,7 @@
     <price>922</price>
     <currencyId>UAH</currencyId>
     <categoryId>1146</categoryId>
-    <quantity_in_stock>124</quantity_in_stock>
+    <quantity_in_stock>123</quantity_in_stock>
     <picture>https://dsn.ua/content/images/19/aloe-vera-gel-juice-berry-1000-ml-83310266872417_+70192c977c.png</picture>
     <picture>https://dsn.ua/content/images/19/aloe-vera-gel-juice-berry-1000-ml-58183032432502_+15eb49dd8b.png</picture>
     <vendorCode>2022-10-1720</vendorCode>
@@ -28640,7 +28640,7 @@
     <price>864</price>
     <currencyId>UAH</currencyId>
     <categoryId>1182</categoryId>
-    <quantity_in_stock>11</quantity_in_stock>
+    <quantity_in_stock>12</quantity_in_stock>
     <picture>https://dsn.ua/content/images/4/75317190242177_+91e8f00377.jpg</picture>
     <picture>https://dsn.ua/content/images/4/fitwin-12kh60g-caramel-peanuts-26520271384503_+635b917885.jpg</picture>
     <picture>https://dsn.ua/content/images/4/fitwin-12kh60g-caramel-peanuts-62368459422738_+5fc4c23757.jpg</picture>
@@ -28911,7 +28911,7 @@
     <price>1486</price>
     <currencyId>UAH</currencyId>
     <categoryId>1154</categoryId>
-    <quantity_in_stock>144</quantity_in_stock>
+    <quantity_in_stock>143</quantity_in_stock>
     <picture>https://dsn.ua/content/images/49/think-magnesium-2000mg-60-tabs-56350220784754_+730fdc241f.jpg</picture>
     <picture>https://dsn.ua/content/images/49/think-magnesium-2000mg-60-tabs-52553346078504_+82d1fe3294.jpg</picture>
     <vendorCode>2022-10-1766</vendorCode>
@@ -28928,7 +28928,7 @@
     <price>749</price>
     <currencyId>UAH</currencyId>
     <categoryId>1154</categoryId>
-    <quantity_in_stock>213</quantity_in_stock>
+    <quantity_in_stock>212</quantity_in_stock>
     <picture>https://dsn.ua/content/images/1/b-12-methylcobalamin-and-adenosylcobalamin-2000mcg-60-tabs-55549945904125_+64b004be17.jpg</picture>
     <picture>https://dsn.ua/content/images/1/b-12-methylcobalamin-and-adenosylcobalamin-2000mcg-60-tabs-83787885776032_+9ab5620f17.jpg</picture>
     <vendorCode>2022-10-1768</vendorCode>
@@ -28945,7 +28945,7 @@
     <price>789</price>
     <currencyId>UAH</currencyId>
     <categoryId>1154</categoryId>
-    <quantity_in_stock>206</quantity_in_stock>
+    <quantity_in_stock>205</quantity_in_stock>
     <picture>https://dsn.ua/content/images/2/b12-adenosylcobalamin-1000mcg-90-tabs-15823287201704_+d3b5c08e53.jpg</picture>
     <picture>https://dsn.ua/content/images/2/b12-adenosylcobalamin-1000mcg-90-tabs-85372520989332_+8949d4a871.jpg</picture>
     <vendorCode>2022-10-1769</vendorCode>
@@ -29048,7 +29048,7 @@
     <price>400</price>
     <currencyId>UAH</currencyId>
     <categoryId>1094</categoryId>
-    <quantity_in_stock>101</quantity_in_stock>
+    <quantity_in_stock>100</quantity_in_stock>
     <picture>https://dsn.ua/content/images/12/pau-darco-bark-550mg-100-vcaps-19234965697519_+d2e14785a7.jpg</picture>
     <picture>https://dsn.ua/content/images/12/pau-darco-bark-550mg-100-vcaps-47937300461526_+484b94f6a2.jpg</picture>
     <vendorCode>2022-10-1780</vendorCode>
@@ -29292,7 +29292,7 @@
     <price>588</price>
     <currencyId>UAH</currencyId>
     <categoryId>1094</categoryId>
-    <quantity_in_stock>409</quantity_in_stock>
+    <quantity_in_stock>407</quantity_in_stock>
     <picture>https://dsn.ua/content/images/28/zinc-copper-100-vcaps-27948876788384_+27dbbc80d6.jpg</picture>
     <picture>https://dsn.ua/content/images/28/zinc-copper-100-vcaps-55650611622795_+0ad5aa26a6.jpg</picture>
     <vendorCode>2022-10-1796</vendorCode>
@@ -29327,7 +29327,7 @@
     <price>865</price>
     <currencyId>UAH</currencyId>
     <categoryId>1094</categoryId>
-    <quantity_in_stock>1153</quantity_in_stock>
+    <quantity_in_stock>1143</quantity_in_stock>
     <picture>https://dsn.ua/content/images/30/magnesium-glycinate-350mg-120-vcaps-29167576088625_+ec66b4edce.jpg</picture>
     <picture>https://dsn.ua/content/images/30/85752427020311_+16e90124ff.jpg</picture>
     <vendorCode>2022-10-1798</vendorCode>
@@ -29378,7 +29378,7 @@
     <price>546</price>
     <currencyId>UAH</currencyId>
     <categoryId>1089</categoryId>
-    <quantity_in_stock>59</quantity_in_stock>
+    <quantity_in_stock>58</quantity_in_stock>
     <picture>https://dsn.ua/content/images/35/pure-magnesium-oil-8-oz-16499511241319_+80b3864cd4.jpg</picture>
     <vendorCode>2022-10-1803</vendorCode>
     <vendor>Life-flo</vendor>
@@ -29598,7 +29598,7 @@
     <price>468</price>
     <currencyId>UAH</currencyId>
     <categoryId>1143</categoryId>
-    <quantity_in_stock>545</quantity_in_stock>
+    <quantity_in_stock>541</quantity_in_stock>
     <picture>https://dsn.ua/content/images/32/magnesium-caps-500-mg-100-vegetarian-capsules-500-mg-100-vegetarian-capsule-42665120569856_+b5a12e25cf.jpg</picture>
     <picture>https://dsn.ua/content/images/32/magnesium-caps-500-mg-100-vegetarian-capsules-500-mg-100-vegetarian-capsule-92021472945389_+66a2e8087d.jpg</picture>
     <vendorCode>2022-10-1887</vendorCode>
@@ -29633,7 +29633,7 @@
     <price>390</price>
     <currencyId>UAH</currencyId>
     <categoryId>1143</categoryId>
-    <quantity_in_stock>79</quantity_in_stock>
+    <quantity_in_stock>78</quantity_in_stock>
     <picture>https://dsn.ua/content/images/36/vitamin-b12-methylcobalamin1-mg-60-vegetarian-lozenges-le-26744763250893_+978b1501a4.jpg</picture>
     <picture>https://dsn.ua/content/images/36/vitamin-b12-methylcobalamin1-mg-60-vegetarian-lozenges-le-87993663399127_+583bdba489.jpg</picture>
     <vendorCode>2022-10-1891</vendorCode>
@@ -29789,7 +29789,7 @@
     <price>604</price>
     <currencyId>UAH</currencyId>
     <categoryId>1143</categoryId>
-    <quantity_in_stock>125</quantity_in_stock>
+    <quantity_in_stock>124</quantity_in_stock>
     <picture>https://dsn.ua/content/images/50/black-cumin-seed-oil-60-softgels-60-softgels-43415436783028_+0a3808da19.jpg</picture>
     <picture>https://dsn.ua/content/images/50/black-cumin-seed-oil-60-softgels-60-softgels-84892239819841_+994f0eecce.jpg</picture>
     <vendorCode>2022-10-1905</vendorCode>
@@ -29962,7 +29962,7 @@
     <price>468</price>
     <currencyId>UAH</currencyId>
     <categoryId>1143</categoryId>
-    <quantity_in_stock>262</quantity_in_stock>
+    <quantity_in_stock>261</quantity_in_stock>
     <picture>https://dsn.ua/content/images/15/bioactive-folate-vitamin-b12-90-veg-caps-90-vegetarian-39180385839576_+9fa5e072a1.jpg</picture>
     <picture>https://dsn.ua/content/images/15/bioactive-folate-vitamin-b12-90-veg-caps-90-vegetarian-80989112085597_+f5800dda38.jpg</picture>
     <vendorCode>2022-10-1920</vendorCode>
@@ -30049,7 +30049,7 @@
     <price>546</price>
     <currencyId>UAH</currencyId>
     <categoryId>1143</categoryId>
-    <quantity_in_stock>1801</quantity_in_stock>
+    <quantity_in_stock>1797</quantity_in_stock>
     <picture>https://dsn.ua/content/images/25/bioactive-complete-b-complexle-51027105608231_+1beb472446.jpg</picture>
     <picture>https://dsn.ua/content/images/25/bioactive-complete-b-complexle-28821737061896_+e371708a16.jpg</picture>
     <vendorCode>2022-10-1930</vendorCode>
@@ -30083,7 +30083,7 @@
     <price>897</price>
     <currencyId>UAH</currencyId>
     <categoryId>1143</categoryId>
-    <quantity_in_stock>401</quantity_in_stock>
+    <quantity_in_stock>400</quantity_in_stock>
     <picture>https://dsn.ua/content/images/34/super-omega-3-epa-dha-fish-oil-sesame-lignans-olive-extract60-softgels-le-96305365483453_+9ca93ffcb1.jpg</picture>
     <picture>https://dsn.ua/content/images/34/super-omega-3-epa-dha-fish-oil-sesame-lignans-olive-extract60-softgels-le-35231770576915_+c59262c346.jpg</picture>
     <vendorCode>2022-10-1939</vendorCode>
@@ -30338,7 +30338,7 @@
     <price>1268</price>
     <currencyId>UAH</currencyId>
     <categoryId>1143</categoryId>
-    <quantity_in_stock>194</quantity_in_stock>
+    <quantity_in_stock>193</quantity_in_stock>
     <picture>https://dsn.ua/content/images/7/one-per-day-multivitamin-60-tablets-60-tablets-35339975529286_+f8473ca823.jpg</picture>
     <picture>https://dsn.ua/content/images/7/one-per-day-multivitamin-60-tablets-60-tablets-25886610029332_+4d01dfadcb.jpg</picture>
     <vendorCode>2022-10-1962</vendorCode>
@@ -30372,7 +30372,7 @@
     <price>1229</price>
     <currencyId>UAH</currencyId>
     <categoryId>1143</categoryId>
-    <quantity_in_stock>417</quantity_in_stock>
+    <quantity_in_stock>416</quantity_in_stock>
     <picture>https://dsn.ua/content/images/13/two-per-day-multivitamin-120-tablets-120-tablets-58429404478076_+43dae4590e.jpg</picture>
     <picture>https://dsn.ua/content/images/13/two-per-day-multivitamin-120-tablets-120-tablets-55668749652878_+d80f0209fe.jpg</picture>
     <vendorCode>2022-10-1968</vendorCode>
@@ -30389,7 +30389,7 @@
     <price>658</price>
     <currencyId>UAH</currencyId>
     <categoryId>1143</categoryId>
-    <quantity_in_stock>1045</quantity_in_stock>
+    <quantity_in_stock>1043</quantity_in_stock>
     <picture>https://dsn.ua/content/images/15/two-per-day-multivitamin-60-tablets-60-tablets-77030733588432_+0b034b0546.jpg</picture>
     <picture>https://dsn.ua/content/images/15/two-per-day-multivitamin-60-tablets-60-tablets-63968698209245_+5f65596d54.jpg</picture>
     <vendorCode>2022-10-1970</vendorCode>
@@ -30406,7 +30406,7 @@
     <price>741</price>
     <currencyId>UAH</currencyId>
     <categoryId>1143</categoryId>
-    <quantity_in_stock>583</quantity_in_stock>
+    <quantity_in_stock>582</quantity_in_stock>
     <picture>https://dsn.ua/content/images/18/two-per-day-multivitamin-60-capsules-60-capsules-58812951619457_+2de3261cc6.jpg</picture>
     <picture>https://dsn.ua/content/images/18/two-per-day-multivitamin-60-capsules-60-capsules-22471680358664_+1e8c10687e.jpg</picture>
     <vendorCode>2022-10-1973</vendorCode>
@@ -30475,7 +30475,7 @@
     <price>795</price>
     <currencyId>UAH</currencyId>
     <categoryId>1088</categoryId>
-    <quantity_in_stock>72</quantity_in_stock>
+    <quantity_in_stock>70</quantity_in_stock>
     <picture>https://dsn.ua/content/images/30/evening-primrose-oil-1300mg-60-softgels-34806851073396_+3df859ecbb.jpg</picture>
     <picture>https://dsn.ua/content/images/30/evening-primrose-oil-1300mg-60-softgels-59508942540677_+2c8412400c.png</picture>
     <vendorCode>2022-10-1985</vendorCode>
@@ -30746,7 +30746,7 @@
     <price>1770</price>
     <currencyId>UAH</currencyId>
     <categoryId>1182</categoryId>
-    <quantity_in_stock>4</quantity_in_stock>
+    <quantity_in_stock>3</quantity_in_stock>
     <picture>https://dsn.ua/content/images/29/matrix-900g-banana-and-cream-36144455924283_+0175cfaf49.jpg</picture>
     <picture>https://dsn.ua/content/images/29/matrix-900g-banana-and-cream-82138328546208_+3d606889c5.jpg</picture>
     <vendorCode>2023-10-2055</vendorCode>
@@ -30780,7 +30780,7 @@
     <price>1770</price>
     <currencyId>UAH</currencyId>
     <categoryId>1182</categoryId>
-    <quantity_in_stock>5</quantity_in_stock>
+    <quantity_in_stock>4</quantity_in_stock>
     <picture>https://dsn.ua/content/images/31/matrix-900g-milk-chocolate-92045257645396_+7a1a3a773d.jpg</picture>
     <picture>https://dsn.ua/content/images/31/matrix-900g-milk-chocolate-32655566339218_+183dc6bfe4.jpg</picture>
     <vendorCode>2023-10-2057</vendorCode>
@@ -31203,7 +31203,7 @@
     <price>483</price>
     <currencyId>UAH</currencyId>
     <categoryId>1094</categoryId>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>9</quantity_in_stock>
     <picture>https://dsn.ua/content/images/35/cascara-sagrada-bark-450mg-100ct-20617203185435_+1d18295832.jpg</picture>
     <picture>https://dsn.ua/content/images/35/cascara-sagrada-bark-450mg-100ct-26707547034886_+106a6e8992.jpg</picture>
     <vendorCode>2023-10-2125</vendorCode>
@@ -31346,7 +31346,7 @@
     <price>563</price>
     <currencyId>UAH</currencyId>
     <categoryId>1094</categoryId>
-    <quantity_in_stock>411</quantity_in_stock>
+    <quantity_in_stock>412</quantity_in_stock>
     <picture>https://dsn.ua/content/images/44/hair-nutrients-60ct-53345598337799_+30ff84b5ea.jpg</picture>
     <picture>https://dsn.ua/content/images/44/hair-nutrients-60ct-44857789819031_+d351d0a009.jpg</picture>
     <vendorCode>2023-10-2134</vendorCode>
@@ -31647,7 +31647,7 @@
     <price>792</price>
     <currencyId>UAH</currencyId>
     <categoryId>1154</categoryId>
-    <quantity_in_stock>12</quantity_in_stock>
+    <quantity_in_stock>11</quantity_in_stock>
     <picture>https://dsn.ua/content/images/13/gaba-90ct-750mg-63733496810313_+9b3a3a5744.jpg</picture>
     <picture>https://dsn.ua/content/images/13/gaba-90ct-750mg-98271158061282_+6942ffd5a8.jpg</picture>
     <vendorCode>2023-10-2153</vendorCode>
@@ -31682,7 +31682,7 @@
     <price>602</price>
     <currencyId>UAH</currencyId>
     <categoryId>1154</categoryId>
-    <quantity_in_stock>6</quantity_in_stock>
+    <quantity_in_stock>7</quantity_in_stock>
     <picture>https://dsn.ua/content/images/15/magnesium-citrate-for-kids-fine-powder-unflavored-can-200mg-4oz-22647438172009_+ba399c1a72.jpg</picture>
     <picture>https://dsn.ua/content/images/15/magnesium-citrate-for-kids-fine-powder-unflavored-can-200mg-4oz-60616030910060_+18ff3b4b01.jpg</picture>
     <picture>https://dsn.ua/content/images/15/magnesium-citrate-for-kids-fine-powder-unflavored-can-200mg-4oz-38869174675152_+906653d529.jpg</picture>
@@ -31806,7 +31806,7 @@
     <price>770</price>
     <currencyId>UAH</currencyId>
     <categoryId>1154</categoryId>
-    <quantity_in_stock>166</quantity_in_stock>
+    <quantity_in_stock>163</quantity_in_stock>
     <picture>https://dsn.ua/content/images/24/enhanced-energy-for-teens-tablet-btl-plastic-60ct-18902911622509_+7168cb8cba.jpg</picture>
     <picture>https://dsn.ua/content/images/24/enhanced-energy-for-teens-tablet-btl-plastic-60ct-68629319160503_+4e7ab5f107.jpg</picture>
     <picture>https://dsn.ua/content/images/24/enhanced-energy-for-teens-tablet-btl-plastic-60ct-43619113597653_+bcc50e2937.jpg</picture>
@@ -31944,7 +31944,7 @@
     <price>640</price>
     <currencyId>UAH</currencyId>
     <categoryId>1146</categoryId>
-    <quantity_in_stock>817</quantity_in_stock>
+    <quantity_in_stock>815</quantity_in_stock>
     <picture>https://dsn.ua/content/images/33/chlorofresh-mint-liquid-16-oz-58784297945947_+1e2f86ec8a.jpg</picture>
     <picture>https://dsn.ua/content/images/33/chlorofresh-mint-liquid-16-oz-16107722913011_+2e63238c22.jpg</picture>
     <vendorCode>2023-10-2173</vendorCode>
@@ -32031,7 +32031,7 @@
     <price>563</price>
     <currencyId>UAH</currencyId>
     <categoryId>1154</categoryId>
-    <quantity_in_stock>638</quantity_in_stock>
+    <quantity_in_stock>636</quantity_in_stock>
     <picture>https://dsn.ua/content/images/47/calcium-citrate-1000mg-90-tabsid-35922235259039_+8f187636ea.jpg</picture>
     <picture>https://dsn.ua/content/images/47/calcium-citrate-1000mg-90-tabsid-46437071114793_+9301cb4a24.png</picture>
     <vendorCode>2023-10-2160</vendorCode>
@@ -32082,7 +32082,7 @@
     <price>453</price>
     <currencyId>UAH</currencyId>
     <categoryId>1088</categoryId>
-    <quantity_in_stock>811</quantity_in_stock>
+    <quantity_in_stock>810</quantity_in_stock>
     <picture>https://dsn.ua/content/images/18/chromium-picolinate-500-mcg-60-caps-79396804968651_+0cf097f73e.jpg</picture>
     <picture>https://dsn.ua/content/images/18/chromium-picolinate-500-mcg-60-caps-65653525579117_+2525d03136.jpg</picture>
     <vendorCode>2023-10-2203</vendorCode>
@@ -32153,7 +32153,7 @@
     <price>509</price>
     <currencyId>UAH</currencyId>
     <categoryId>1088</categoryId>
-    <quantity_in_stock>77</quantity_in_stock>
+    <quantity_in_stock>71</quantity_in_stock>
     <picture>https://dsn.ua/content/images/24/vitamin-c-500mg-with-rose-hips-100-tabs-53082406364330_+21e9503edb.jpg</picture>
     <picture>https://dsn.ua/content/images/24/vitamin-c-500mg-with-rose-hips-100-tabs-75210911342639_+e33fb7a9aa.jpg</picture>
     <vendorCode>100-39-0726512-20</vendorCode>
@@ -32383,7 +32383,7 @@
     <price>435</price>
     <currencyId>UAH</currencyId>
     <categoryId>1168</categoryId>
-    <quantity_in_stock>1224</quantity_in_stock>
+    <quantity_in_stock>1175</quantity_in_stock>
     <picture>https://dsn.ua/content/images/1/ultra-mag-magnesium-complex-60-tablets-53776170210151_+8030113f5c.jpg</picture>
     <picture>https://dsn.ua/content/images/1/ultra-mag-magnesium-complex-60-tablets-17448480082260_+13cc1f3479.jpg</picture>
     <picture>https://dsn.ua/content/images/1/ultra-mag-magnesium-complex-60-tablets-57790559624613_+aac40192ec.jpg</picture>
@@ -32829,7 +32829,7 @@
     <price>662</price>
     <currencyId>UAH</currencyId>
     <categoryId>1094</categoryId>
-    <quantity_in_stock>14</quantity_in_stock>
+    <quantity_in_stock>13</quantity_in_stock>
     <picture>https://dsn.ua/content/images/35/vitamin-b-12-2000mcg-90-lozenges-natural-cherry-39989064849295_+3a88a43402.jpg</picture>
     <picture>https://dsn.ua/content/images/35/vitamin-b-12-2000mcg-90-lozenges-natural-cherry-53411518263488_+02d84783e3.jpg</picture>
     <vendorCode>2023-10-2387</vendorCode>
@@ -32965,7 +32965,7 @@
     <price>759</price>
     <currencyId>UAH</currencyId>
     <categoryId>1094</categoryId>
-    <quantity_in_stock>11</quantity_in_stock>
+    <quantity_in_stock>10</quantity_in_stock>
     <picture>https://dsn.ua/content/images/43/hair-nutrients-120-vcaps-61107031492360_+5d2a406ec6.jpg</picture>
     <picture>https://dsn.ua/content/images/43/hair-nutrients-120-vcaps-27352782535291_+1d86c7330e.jpg</picture>
     <vendorCode>2023-10-2395</vendorCode>
@@ -33069,7 +33069,7 @@
     <price>1018</price>
     <currencyId>UAH</currencyId>
     <categoryId>1094</categoryId>
-    <quantity_in_stock>55</quantity_in_stock>
+    <quantity_in_stock>54</quantity_in_stock>
     <picture>https://dsn.ua/content/images/50/total-calm-mood-support-30-vcaps-99374694684057_+408bc2b2f7.jpg</picture>
     <picture>https://dsn.ua/content/images/50/total-calm-mood-support-30-vcaps-84508176483439_+668eedc002.jpg</picture>
     <vendorCode>2023-10-2402</vendorCode>
@@ -33278,7 +33278,7 @@
     <price>486</price>
     <currencyId>UAH</currencyId>
     <categoryId>1094</categoryId>
-    <quantity_in_stock>435</quantity_in_stock>
+    <quantity_in_stock>433</quantity_in_stock>
     <picture>https://dsn.ua/content/images/13/iron-50mg-60-vcaps-72878105616269_+3b3e5dd585.jpg</picture>
     <picture>https://dsn.ua/content/images/13/iron-50mg-60-vcaps-98499874454924_+7453c858da.jpg</picture>
     <vendorCode>2023-10-2417</vendorCode>
@@ -33313,7 +33313,7 @@
     <price>1305</price>
     <currencyId>UAH</currencyId>
     <categoryId>1094</categoryId>
-    <quantity_in_stock>566</quantity_in_stock>
+    <quantity_in_stock>565</quantity_in_stock>
     <picture>https://dsn.ua/content/images/15/once-daily-woman-multi-vitamin-90-vcaps-79973599790328_+8e75b21481.jpg</picture>
     <picture>https://dsn.ua/content/images/15/once-daily-woman-multi-vitamin-90-vcaps-25459887061966_+4dd54648f2.jpg</picture>
     <vendorCode>2023-10-2419</vendorCode>
@@ -33417,7 +33417,7 @@
     <price>559</price>
     <currencyId>UAH</currencyId>
     <categoryId>1154</categoryId>
-    <quantity_in_stock>47</quantity_in_stock>
+    <quantity_in_stock>46</quantity_in_stock>
     <picture>https://dsn.ua/content/images/21/nac-600mg-30-caps-42173223241145_+4032a96ce1.jpg</picture>
     <picture>https://dsn.ua/content/images/21/nac-600mg-30-caps-70993978991400_+31f5d88e13.jpg</picture>
     <vendorCode>2023-10-2425</vendorCode>
@@ -33469,7 +33469,7 @@
     <price>1690</price>
     <currencyId>UAH</currencyId>
     <categoryId>1186</categoryId>
-    <quantity_in_stock>235</quantity_in_stock>
+    <quantity_in_stock>225</quantity_in_stock>
     <picture>https://dsn.ua/content/images/13/compact-whey-gold-1000g-peach-yoghurt-49691074358768_+fe88ec7239.jpg</picture>
     <picture>https://dsn.ua/content/images/13/compact-whey-gold-1000g-peach-yoghurt-98676771675466_+67fdea113b.png</picture>
     <vendorCode>2023-10-2449</vendorCode>
@@ -34009,7 +34009,7 @@
     <price>173</price>
     <currencyId>UAH</currencyId>
     <categoryId>1067</categoryId>
-    <quantity_in_stock>126</quantity_in_stock>
+    <quantity_in_stock>115</quantity_in_stock>
     <picture>https://dsn.ua/content/images/34/shaker-700ml-blackid-28336089370322_+e4855aa17a.jpg</picture>
     <vendorCode>2023-10-2642</vendorCode>
     <vendor>Optimum Nutrition</vendor>
@@ -34094,7 +34094,7 @@
     <price>763</price>
     <currencyId>UAH</currencyId>
     <categoryId>1182</categoryId>
-    <quantity_in_stock>5</quantity_in_stock>
+    <quantity_in_stock>6</quantity_in_stock>
     <picture>https://dsn.ua/content/images/11/coco-caramel-20x40g-pineapple-91280610409229_+163d5c91a7.jpg</picture>
     <picture>https://dsn.ua/content/images/11/coco-caramel-20x40g-pineapple-27659779177586_+58b8a6b7cc.jpg</picture>
     <picture>https://dsn.ua/content/images/11/coco-caramel-20x40g-pineapple-70677054520234_+573b8d1db1.jpg</picture>
@@ -34112,7 +34112,7 @@
     <price>780</price>
     <currencyId>UAH</currencyId>
     <categoryId>1182</categoryId>
-    <quantity_in_stock>11</quantity_in_stock>
+    <quantity_in_stock>12</quantity_in_stock>
     <picture>https://dsn.ua/content/images/12/coco-caramel-20x40g-almond-92860683163719_+7aedb19b36.jpg</picture>
     <picture>https://dsn.ua/content/images/12/coco-caramel-20x40g-almond-62929715989673_+8fca58a367.jpg</picture>
     <picture>https://dsn.ua/content/images/12/coco-caramel-20x40g-almond-18533862032466_+9805d282fe.jpg</picture>
@@ -34201,7 +34201,7 @@
     <price>746</price>
     <currencyId>UAH</currencyId>
     <categoryId>1073</categoryId>
-    <quantity_in_stock>49</quantity_in_stock>
+    <quantity_in_stock>48</quantity_in_stock>
     <picture>https://dsn.ua/content/images/17/calcium-magnesium-zinc-250-caps-17326058667270_+b31f95df01.jpg</picture>
     <picture>https://dsn.ua/content/images/17/calcium-magnesium-zinc-250-caps-40704127477979_+85914a133c.jpg</picture>
     <vendorCode>2023-10-2672</vendorCode>
@@ -34597,7 +34597,7 @@
     <price>504</price>
     <currencyId>UAH</currencyId>
     <categoryId>1168</categoryId>
-    <quantity_in_stock>9</quantity_in_stock>
+    <quantity_in_stock>7</quantity_in_stock>
     <picture>https://dsn.ua/content/images/1/gastricsoothe-30-caps-30163306102694_+36c18f8e34.jpg</picture>
     <picture>https://dsn.ua/content/images/1/gastricsoothe-30-caps-50313282910917_+a009f97374.jpg</picture>
     <vendorCode>2023-10-2706</vendorCode>
@@ -36071,7 +36071,7 @@
     <price>449</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>37</quantity_in_stock>
+    <quantity_in_stock>36</quantity_in_stock>
     <picture>https://dsn.ua/content/images/7/copper-glycinate-3mg-120-tabsid-72778042112483_+ba57e206ea.jpg</picture>
     <picture>https://dsn.ua/content/images/7/copper-glycinate-3mg-120-tabsid-76416652237519_+1504c5cb3b.jpg</picture>
     <picture>https://dsn.ua/content/images/7/copper-glycinate-3mg-120-tabsid-97538031225262_+8b819df94b.jpg</picture>
@@ -36380,7 +36380,7 @@
     <price>434</price>
     <currencyId>UAH</currencyId>
     <categoryId>1094</categoryId>
-    <quantity_in_stock>31</quantity_in_stock>
+    <quantity_in_stock>30</quantity_in_stock>
     <picture>https://dsn.ua/content/images/26/bio-zinc-15mg-100-vcaps-45741517053052_+aad5e2d9ee.jpg</picture>
     <picture>https://dsn.ua/content/images/26/bio-zinc-15mg-100-vcaps-39630396104162_+912d42e9c9.jpg</picture>
     <vendorCode>2023-10-3154</vendorCode>
@@ -36465,7 +36465,7 @@
     <price>458</price>
     <currencyId>UAH</currencyId>
     <categoryId>1154</categoryId>
-    <quantity_in_stock>38</quantity_in_stock>
+    <quantity_in_stock>39</quantity_in_stock>
     <picture>https://dsn.ua/content/images/31/chlorophyll-20mg-100-tabs-84011926194408_+e56a9dfcbf.jpg</picture>
     <picture>https://dsn.ua/content/images/31/chlorophyll-20mg-100-tabs-25336310773260_+6f2e797875.jpg</picture>
     <vendorCode>2023-10-3159</vendorCode>
@@ -36517,7 +36517,7 @@
     <price>563</price>
     <currencyId>UAH</currencyId>
     <categoryId>1086</categoryId>
-    <quantity_in_stock>1124</quantity_in_stock>
+    <quantity_in_stock>1121</quantity_in_stock>
     <picture>https://dsn.ua/content/images/20/vitamin-d3-highest-potency-5000-iu-125-mcg-250-sgelsid-58440369661554_+c8224d0d9c.jpg</picture>
     <picture>https://dsn.ua/content/images/20/vitamin-d3-highest-potency-5000-iu-125-mcg-250-sgelsid-70316054427827_+2079dec768.jpg</picture>
     <vendorCode>100-94-7468031-20</vendorCode>
@@ -36534,7 +36534,7 @@
     <price>394</price>
     <currencyId>UAH</currencyId>
     <categoryId>1086</categoryId>
-    <quantity_in_stock>278</quantity_in_stock>
+    <quantity_in_stock>276</quantity_in_stock>
     <picture>https://dsn.ua/content/images/21/chromium-picolinate-200mcg-200-saps-73388101254805_+70129e20b7.jpg</picture>
     <picture>https://dsn.ua/content/images/21/chromium-picolinate-200mcg-200-saps-96916730036034_+256bb95037.jpg</picture>
     <vendorCode>100-43-2938179-20</vendorCode>
@@ -36622,7 +36622,7 @@
     <price>691</price>
     <currencyId>UAH</currencyId>
     <categoryId>1094</categoryId>
-    <quantity_in_stock>12</quantity_in_stock>
+    <quantity_in_stock>10</quantity_in_stock>
     <picture>https://dsn.ua/content/images/8/inositol-500mg-100-vcapsid-29847430224558_+504f8c42d6.jpg</picture>
     <picture>https://dsn.ua/content/images/8/inositol-500mg-100-vcapsid-37991666028720_+d17d16ee8c.jpg</picture>
     <vendorCode>2023-10-3208</vendorCode>
@@ -36776,7 +36776,7 @@
     <price>1248</price>
     <currencyId>UAH</currencyId>
     <categoryId>1143</categoryId>
-    <quantity_in_stock>144</quantity_in_stock>
+    <quantity_in_stock>143</quantity_in_stock>
     <picture>https://dsn.ua/content/images/22/cognitex-basics-30-softgels-63937328753753_+2852f2de7f.jpg</picture>
     <picture>https://dsn.ua/content/images/22/cognitex-basics-30-softgels-26017814949033_+d8beae1d85.jpg</picture>
     <vendorCode>2023-10-3222</vendorCode>
@@ -37162,7 +37162,7 @@
     <price>463</price>
     <currencyId>UAH</currencyId>
     <categoryId>1168</categoryId>
-    <quantity_in_stock>997</quantity_in_stock>
+    <quantity_in_stock>953</quantity_in_stock>
     <picture>https://dsn.ua/content/images/29/ultra-mag-90-vcaps-46992780078843_+7a5e3f6bd1.jpg</picture>
     <picture>https://dsn.ua/content/images/29/ultra-mag-90-vcaps-64382362144806_+7ff42542cd.jpg</picture>
     <picture>https://dsn.ua/content/images/29/ultra-mag-90-vcaps-55632885507202_+72a778245d.jpg</picture>
@@ -37180,7 +37180,7 @@
     <price>854</price>
     <currencyId>UAH</currencyId>
     <categoryId>1168</categoryId>
-    <quantity_in_stock>1204</quantity_in_stock>
+    <quantity_in_stock>1196</quantity_in_stock>
     <picture>https://dsn.ua/content/images/31/ultra-mag-180-vcaps-40170635474136_+e877fd19ef.jpg</picture>
     <picture>https://dsn.ua/content/images/31/ultra-mag-180-vcaps-55348668524532_+9ba51d4b08.jpg</picture>
     <picture>https://dsn.ua/content/images/31/ultra-mag-180-vcaps-86560469479855_+e2b530e25a.jpg</picture>
@@ -37198,7 +37198,7 @@
     <price>1722</price>
     <currencyId>UAH</currencyId>
     <categoryId>1168</categoryId>
-    <quantity_in_stock>304</quantity_in_stock>
+    <quantity_in_stock>296</quantity_in_stock>
     <picture>https://dsn.ua/content/images/33/ultra-mag-360-vcaps-87663749631093_+ce9c09a384.jpg</picture>
     <picture>https://dsn.ua/content/images/33/ultra-mag-360-vcaps-50094383581125_+2c4ef0b71d.jpg</picture>
     <picture>https://dsn.ua/content/images/33/ultra-mag-360-vcaps-77600498490238_+0efb8ef982.jpg</picture>
@@ -37374,7 +37374,7 @@
     <price>746</price>
     <currencyId>UAH</currencyId>
     <categoryId>1313</categoryId>
-    <quantity_in_stock>24</quantity_in_stock>
+    <quantity_in_stock>25</quantity_in_stock>
     <picture>https://dsn.ua/content/images/45/organic-shiitake-extract-60-veg-caps-67831553885342_+e992044840.png</picture>
     <picture>https://dsn.ua/content/images/45/organic-shiitake-extract-60-veg-caps-82284503229089_+14f0425109.png</picture>
     <picture>https://dsn.ua/content/images/45/organic-shiitake-extract-60-veg-caps-79503794929383_+77178f6829.png</picture>
@@ -37563,7 +37563,7 @@
     <price>1004</price>
     <currencyId>UAH</currencyId>
     <categoryId>1086</categoryId>
-    <quantity_in_stock>399</quantity_in_stock>
+    <quantity_in_stock>400</quantity_in_stock>
     <picture>https://dsn.ua/content/images/23/berberine-complex-with-cinnamon-gymnema-fenugreek-90-vcaps-71473371445754_+8560bb54a6.jpg</picture>
     <picture>https://dsn.ua/content/images/23/berberine-complex-with-cinnamon-gymnema-fenugreek-90-vcaps-16970687309001_+ec70406afa.jpg</picture>
     <vendorCode>100-43-8395755-20</vendorCode>
@@ -37977,7 +37977,7 @@
     <price>814</price>
     <currencyId>UAH</currencyId>
     <categoryId>1094</categoryId>
-    <quantity_in_stock>114</quantity_in_stock>
+    <quantity_in_stock>113</quantity_in_stock>
     <picture>https://dsn.ua/content/images/29/chromium-picolinate-1000mcg-100-lozenges-lemon-raspberry-51977365084552_+4c90010537.jpg</picture>
     <picture>https://dsn.ua/content/images/29/chromium-picolinate-1000mcg-100-lozenges-lemon-raspberry-31880654918781_+9a67f978f9.jpg</picture>
     <vendorCode>2023-10-3435</vendorCode>
@@ -37994,7 +37994,7 @@
     <price>865</price>
     <currencyId>UAH</currencyId>
     <categoryId>1094</categoryId>
-    <quantity_in_stock>22</quantity_in_stock>
+    <quantity_in_stock>21</quantity_in_stock>
     <picture>https://dsn.ua/content/images/30/methyl-folate-1000mcg-60-lozenges-78697710283904_+0c7db084bf.jpg</picture>
     <picture>https://dsn.ua/content/images/30/methyl-folate-1000mcg-60-lozenges-73947582285036_+5174f265ea.jpg</picture>
     <vendorCode>2023-10-3436</vendorCode>
@@ -38079,7 +38079,7 @@
     <price>2098</price>
     <currencyId>UAH</currencyId>
     <categoryId>1320</categoryId>
-    <quantity_in_stock>265</quantity_in_stock>
+    <quantity_in_stock>249</quantity_in_stock>
     <picture>https://dsn.ua/content/images/35/collagen-peptides-454g-unflavored-84974893810732_+f569112e81.jpg</picture>
     <picture>https://dsn.ua/content/images/35/41039592198222_+d4cb013406.jpg</picture>
     <vendorCode>2023-10-3441</vendorCode>
@@ -38113,7 +38113,7 @@
     <price>934</price>
     <currencyId>UAH</currencyId>
     <categoryId>1320</categoryId>
-    <quantity_in_stock>337</quantity_in_stock>
+    <quantity_in_stock>336</quantity_in_stock>
     <picture>https://dsn.ua/content/images/37/omega-3-fish-oil-alaska-pollock-1250mg-30-softgels-59545592844065_+cd97af7ac2.jpg</picture>
     <picture>https://dsn.ua/content/images/37/omega-3-fish-oil-alaska-pollock-1250mg-30-softgels-66080828622182_+ea21af4849.jpg</picture>
     <vendorCode>2023-10-3443</vendorCode>
@@ -38130,7 +38130,7 @@
     <price>1628</price>
     <currencyId>UAH</currencyId>
     <categoryId>1320</categoryId>
-    <quantity_in_stock>369</quantity_in_stock>
+    <quantity_in_stock>361</quantity_in_stock>
     <picture>https://dsn.ua/content/images/38/omega-3-fish-oil-alaska-pollock-1250mg-90-softgels-71314556995295_+831cc8a0a3.jpg</picture>
     <picture>https://dsn.ua/content/images/38/omega-3-fish-oil-alaska-pollock-1250mg-90-softgels-82307248329356_+de0a41b369.jpg</picture>
     <vendorCode>2023-10-3444</vendorCode>
@@ -38471,7 +38471,7 @@
     <price>830</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>1972</quantity_in_stock>
+    <quantity_in_stock>1971</quantity_in_stock>
     <picture>https://dsn.ua/content/images/37/chitosan-120caps-97511207356506_+ca0cb8e6e1.jpeg</picture>
     <picture>https://dsn.ua/content/images/37/chitosan-120caps-75794724759449_+b37aa36053.jpeg</picture>
     <picture>https://dsn.ua/content/images/37/chitosan-120caps-17758494019880_+d5ad5739ad.jpeg</picture>
@@ -39266,7 +39266,7 @@
     <price>758</price>
     <currencyId>UAH</currencyId>
     <categoryId>1088</categoryId>
-    <quantity_in_stock>104</quantity_in_stock>
+    <quantity_in_stock>101</quantity_in_stock>
     <picture>https://dsn.ua/content/images/29/folic-acid-800-mcg-250-tabs-82398369399964_+54d4dbad70.jpg</picture>
     <picture>https://dsn.ua/content/images/29/folic-acid-800-mcg-250-tabs-38885213445077_+b4dfb2ead3.jpg</picture>
     <vendorCode>2023-10-3669</vendorCode>
@@ -39300,7 +39300,7 @@
     <price>800</price>
     <currencyId>UAH</currencyId>
     <categoryId>1088</categoryId>
-    <quantity_in_stock>79</quantity_in_stock>
+    <quantity_in_stock>78</quantity_in_stock>
     <picture>https://dsn.ua/content/images/31/liquid-calcium-magnesium-citrate-with-vitamin-d3-473ml-natural-orange-vanilla-92227740220234_+d822a11526.jpg</picture>
     <picture>https://dsn.ua/content/images/31/liquid-calcium-magnesium-citrate-with-vitamin-d3-473ml-natural-orange-vanilla-67103346231535_+b1735a7cc9.jpg</picture>
     <vendorCode>2023-10-3671</vendorCode>
@@ -39334,7 +39334,7 @@
     <price>803</price>
     <currencyId>UAH</currencyId>
     <categoryId>1088</categoryId>
-    <quantity_in_stock>14</quantity_in_stock>
+    <quantity_in_stock>13</quantity_in_stock>
     <picture>https://dsn.ua/content/images/33/calcium-citrate-with-vitamin-d3-120-tabs-29116167524856_+276e360fab.jpg</picture>
     <picture>https://dsn.ua/content/images/33/calcium-citrate-with-vitamin-d3-120-tabs-11728549021959_+72ea88deea.jpg</picture>
     <vendorCode>2023-10-3673</vendorCode>
@@ -39420,7 +39420,7 @@
     <price>897</price>
     <currencyId>UAH</currencyId>
     <categoryId>1088</categoryId>
-    <quantity_in_stock>640</quantity_in_stock>
+    <quantity_in_stock>639</quantity_in_stock>
     <picture>https://dsn.ua/content/images/39/choline-inositol-500-mg-500-mg-100-vcaps-37598292747025_+532a1f0244.jpg</picture>
     <picture>https://dsn.ua/content/images/39/choline-inositol-500-mg-500-mg-100-vcaps-45647575966546_+231f17a0da.jpg</picture>
     <vendorCode>2023-10-3679</vendorCode>
@@ -39522,7 +39522,7 @@
     <price>1044</price>
     <currencyId>UAH</currencyId>
     <categoryId>1088</categoryId>
-    <quantity_in_stock>20</quantity_in_stock>
+    <quantity_in_stock>12</quantity_in_stock>
     <picture>https://dsn.ua/content/images/49/collagen-hyaluronic-acid-complex-30-tabs-17344020746563_+676edbd23f.jpg</picture>
     <picture>https://dsn.ua/content/images/49/collagen-hyaluronic-acid-complex-30-tabs-17140830299659_+ce9588f13e.jpg</picture>
     <vendorCode>2023-10-3689</vendorCode>
@@ -39539,7 +39539,7 @@
     <price>2219</price>
     <currencyId>UAH</currencyId>
     <categoryId>1088</categoryId>
-    <quantity_in_stock>32</quantity_in_stock>
+    <quantity_in_stock>31</quantity_in_stock>
     <picture>https://dsn.ua/content/images/50/extra-strength-glucosamine-chondroitin-msm-with-ester-c-180-tabs-39044294338054_+732725c560.jpg</picture>
     <picture>https://dsn.ua/content/images/50/extra-strength-glucosamine-chondroitin-msm-with-ester-c-180-tabs-42172693950090_+2167f1fa8b.jpg</picture>
     <vendorCode>2023-10-3690</vendorCode>
@@ -39590,7 +39590,7 @@
     <price>1150</price>
     <currencyId>UAH</currencyId>
     <categoryId>1088</categoryId>
-    <quantity_in_stock>98</quantity_in_stock>
+    <quantity_in_stock>97</quantity_in_stock>
     <picture>https://dsn.ua/content/images/4/gentle-iron-180-caps-96630906925331_+645cd9148c.jpg</picture>
     <picture>https://dsn.ua/content/images/4/gentle-iron-180-caps-24326800471942_+86b1808b38.jpg</picture>
     <vendorCode>2023-10-3694</vendorCode>
@@ -39607,7 +39607,7 @@
     <price>601</price>
     <currencyId>UAH</currencyId>
     <categoryId>1088</categoryId>
-    <quantity_in_stock>664</quantity_in_stock>
+    <quantity_in_stock>663</quantity_in_stock>
     <picture>https://dsn.ua/content/images/5/calcium-magnesium-plus-zinc-100-tabs-58633503387546_+35e3299237.jpg</picture>
     <picture>https://dsn.ua/content/images/5/calcium-magnesium-plus-zinc-100-tabs-43357548852190_+0f77d51553.jpg</picture>
     <vendorCode>2023-10-3695</vendorCode>
@@ -39657,7 +39657,7 @@
     <price>679</price>
     <currencyId>UAH</currencyId>
     <categoryId>1088</categoryId>
-    <quantity_in_stock>770</quantity_in_stock>
+    <quantity_in_stock>769</quantity_in_stock>
     <picture>https://dsn.ua/content/images/8/b-complex-100-50-vcaps-73001895964036_+b07edf2241.jpg</picture>
     <picture>https://dsn.ua/content/images/8/b-complex-100-50-vcaps-76343879875481_+a9f7ea4db7.jpg</picture>
     <vendorCode>2023-10-3698</vendorCode>
@@ -39725,7 +39725,7 @@
     <price>832</price>
     <currencyId>UAH</currencyId>
     <categoryId>1088</categoryId>
-    <quantity_in_stock>18</quantity_in_stock>
+    <quantity_in_stock>17</quantity_in_stock>
     <picture>https://dsn.ua/content/images/12/choline-350-mg-100-vcaps-24947200885395_+4fb0fb2d49.jpg</picture>
     <picture>https://dsn.ua/content/images/12/choline-350-mg-100-vcaps-89030938429767_+0b2b6934a4.jpg</picture>
     <vendorCode>2023-10-3702</vendorCode>
@@ -39742,7 +39742,7 @@
     <price>647</price>
     <currencyId>UAH</currencyId>
     <categoryId>1088</categoryId>
-    <quantity_in_stock>129</quantity_in_stock>
+    <quantity_in_stock>128</quantity_in_stock>
     <picture>https://dsn.ua/content/images/13/biotin-5000-mcg-50-vcaps-79002572071870_+6c8a91eb01.jpg</picture>
     <picture>https://dsn.ua/content/images/13/biotin-5000-mcg-50-vcaps-31637480512104_+ed2e90a273.jpg</picture>
     <vendorCode>2023-10-3703</vendorCode>
@@ -39759,7 +39759,7 @@
     <price>554</price>
     <currencyId>UAH</currencyId>
     <categoryId>1088</categoryId>
-    <quantity_in_stock>303</quantity_in_stock>
+    <quantity_in_stock>302</quantity_in_stock>
     <picture>https://dsn.ua/content/images/14/vitamin-b12-500mcg-100-tabs-46165161636869_+c19f296bed.jpg</picture>
     <picture>https://dsn.ua/content/images/14/vitamin-b12-500mcg-100-tabs-47580782915097_+cf4090404a.jpg</picture>
     <vendorCode>2023-10-3704</vendorCode>
@@ -39810,7 +39810,7 @@
     <price>656</price>
     <currencyId>UAH</currencyId>
     <categoryId>1088</categoryId>
-    <quantity_in_stock>461</quantity_in_stock>
+    <quantity_in_stock>460</quantity_in_stock>
     <picture>https://dsn.ua/content/images/17/taurine-500mg-100-vcaps-91003949566794_+ee81b6828f.jpg</picture>
     <picture>https://dsn.ua/content/images/17/taurine-500mg-100-vcaps-32823235949416_+9359eaec40.jpg</picture>
     <vendorCode>2023-10-3707</vendorCode>
@@ -39948,7 +39948,7 @@
     <price>730</price>
     <currencyId>UAH</currencyId>
     <categoryId>1088</categoryId>
-    <quantity_in_stock>39</quantity_in_stock>
+    <quantity_in_stock>37</quantity_in_stock>
     <picture>https://dsn.ua/content/images/36/l-lysine-1000-mg-100-tabs-59920140677332_+e313d42c05.jpg</picture>
     <picture>https://dsn.ua/content/images/36/l-lysine-1000-mg-100-tabs-68459396069465_+2ad4d087a9.jpg</picture>
     <vendorCode>100-17-9566270-20</vendorCode>
@@ -39966,7 +39966,7 @@
     <price>829</price>
     <currencyId>UAH</currencyId>
     <categoryId>1088</categoryId>
-    <quantity_in_stock>627</quantity_in_stock>
+    <quantity_in_stock>621</quantity_in_stock>
     <picture>https://dsn.ua/content/images/37/omega-3-fish-oil-concentrate-120-softgels-90472945676571_+6d5c9e5e27.jpg</picture>
     <picture>https://dsn.ua/content/images/37/omega-3-fish-oil-concentrate-120-softgels-40112223697254_+6603dca454.jpg</picture>
     <vendorCode>100-58-5816361-20</vendorCode>
@@ -40017,7 +40017,7 @@
     <price>656</price>
     <currencyId>UAH</currencyId>
     <categoryId>1088</categoryId>
-    <quantity_in_stock>721</quantity_in_stock>
+    <quantity_in_stock>720</quantity_in_stock>
     <picture>https://dsn.ua/content/images/40/vitamin-d3-cholecalciferol-125-mcg-5000-iu-60-vcaps-21353696891318_+f536577f70.jpg</picture>
     <picture>https://dsn.ua/content/images/40/vitamin-d3-cholecalciferol-125-mcg-5000-iu-60-vcaps-52894504333713_+6c7ca35fef.jpg</picture>
     <vendorCode>100-78-7449561-20</vendorCode>
@@ -40521,7 +40521,7 @@
     <price>452</price>
     <currencyId>UAH</currencyId>
     <categoryId>1308</categoryId>
-    <quantity_in_stock>78</quantity_in_stock>
+    <quantity_in_stock>77</quantity_in_stock>
     <picture>https://dsn.ua/content/images/25/b12-methylcobalamin-1000-mcg-90-tabs-14735268384318_+11b4be64c7.jpg</picture>
     <picture>https://dsn.ua/content/images/25/b12-methylcobalamin-1000-mcg-90-tabs-74807383859392_+41bbda7972.jpg</picture>
     <vendorCode>2023-10-3806</vendorCode>
@@ -40981,7 +40981,7 @@
     <price>1520</price>
     <currencyId>UAH</currencyId>
     <categoryId>1308</categoryId>
-    <quantity_in_stock>896</quantity_in_stock>
+    <quantity_in_stock>891</quantity_in_stock>
     <picture>https://dsn.ua/content/images/2/66910066885164_+572eae428d.jpg</picture>
     <picture>https://dsn.ua/content/images/2/wellbetx-berberine-500mg-120-vcaps-57740899194345_+a21bd774d8.jpg</picture>
     <vendorCode>2023-10-3833</vendorCode>
@@ -41278,7 +41278,7 @@
     <price>205</price>
     <currencyId>UAH</currencyId>
     <categoryId>1307</categoryId>
-    <quantity_in_stock>583</quantity_in_stock>
+    <quantity_in_stock>580</quantity_in_stock>
     <picture>https://dsn.ua/content/images/8/hair-follicle-stimulator-59-ml-28114512325425_+ee5e11b375.jpg</picture>
     <picture>https://dsn.ua/content/images/8/hair-follicle-stimulator-59-ml-79210620016412_+89148f60b3.jpg</picture>
     <vendorCode>2023-10-3887</vendorCode>
@@ -41466,7 +41466,7 @@
     <price>575</price>
     <currencyId>UAH</currencyId>
     <categoryId>1089</categoryId>
-    <quantity_in_stock>11</quantity_in_stock>
+    <quantity_in_stock>10</quantity_in_stock>
     <picture>https://dsn.ua/content/images/41/pure-magnesium-flakes-1.65lb-26.4oz-73923734071637_+8f510d8923.jpg</picture>
     <picture>https://dsn.ua/content/images/41/pure-magnesium-flakes-1.65lb-26.4oz-37901387044787_+e133ea0419.jpg</picture>
     <vendorCode>2023-10-3983</vendorCode>
@@ -41706,7 +41706,7 @@
     <price>882</price>
     <currencyId>UAH</currencyId>
     <categoryId>1308</categoryId>
-    <quantity_in_stock>1125</quantity_in_stock>
+    <quantity_in_stock>1121</quantity_in_stock>
     <picture>https://dsn.ua/content/images/35/wellbetx-berberine-500mg-60-vcaps-62303079961473_+789214adc3.jpg</picture>
     <picture>https://dsn.ua/content/images/35/wellbetx-berberine-500mg-60-vcaps-48112080259876_+72d047337b.jpg</picture>
     <vendorCode>2023-10-4053</vendorCode>
@@ -42036,7 +42036,7 @@
     <price>533</price>
     <currencyId>UAH</currencyId>
     <categoryId>1086</categoryId>
-    <quantity_in_stock>1660</quantity_in_stock>
+    <quantity_in_stock>1657</quantity_in_stock>
     <picture>https://dsn.ua/content/images/5/inositol-650mg-100-caps-26528388754531_+2b8235d71b.jpg</picture>
     <picture>https://dsn.ua/content/images/5/inositol-650mg-100-caps-42095526112235_+363eb5baf4.jpg</picture>
     <vendorCode>2023-10-4072</vendorCode>
@@ -42123,7 +42123,7 @@
     <price>768</price>
     <currencyId>UAH</currencyId>
     <categoryId>1182</categoryId>
-    <quantity_in_stock>182</quantity_in_stock>
+    <quantity_in_stock>181</quantity_in_stock>
     <picture>https://dsn.ua/content/images/40/srunch-bar-12x50g-blueberry-muffin-25497540447251_+bf0a4a4594.jpg</picture>
     <picture>https://dsn.ua/content/images/40/srunch-bar-12x50g-blueberry-muffin-21281094538394_+cbfc57cd47.jpg</picture>
     <vendorCode>2023-10-4079</vendorCode>
@@ -42140,7 +42140,7 @@
     <price>768</price>
     <currencyId>UAH</currencyId>
     <categoryId>1182</categoryId>
-    <quantity_in_stock>13</quantity_in_stock>
+    <quantity_in_stock>11</quantity_in_stock>
     <picture>https://dsn.ua/content/images/41/crunch-bar-12x50g-ice-cream-and-salted-caramel-94460123481946_+a30c21f379.jpg</picture>
     <picture>https://dsn.ua/content/images/41/crunch-bar-12x50g-ice-cream-and-salted-caramel-66216360062231_+6b88155ab6.jpg</picture>
     <vendorCode>2023-10-4080</vendorCode>
@@ -42687,7 +42687,7 @@
     <price>1865</price>
     <currencyId>UAH</currencyId>
     <categoryId>1088</categoryId>
-    <quantity_in_stock>16</quantity_in_stock>
+    <quantity_in_stock>14</quantity_in_stock>
     <picture>https://dsn.ua/content/images/47/prostate-support-60-vcaps-52739460205913_+d96b4a7760.jpg</picture>
     <picture>https://dsn.ua/content/images/47/prostate-support-60-vcaps-37809970263039_+43fe4d36a3.jpg</picture>
     <vendorCode>2023-10-4133</vendorCode>
@@ -42741,7 +42741,7 @@
     <price>730</price>
     <currencyId>UAH</currencyId>
     <categoryId>1088</categoryId>
-    <quantity_in_stock>82</quantity_in_stock>
+    <quantity_in_stock>81</quantity_in_stock>
     <picture>https://dsn.ua/content/images/50/selenium-200mcg-100-tabs-78156742263726_+2887ff254e.jpg</picture>
     <picture>https://dsn.ua/content/images/50/selenium-200mcg-100-tabs-39019007125011_+64a2647185.jpg</picture>
     <vendorCode>2023-10-4136</vendorCode>
@@ -42966,7 +42966,7 @@
     <price>786</price>
     <currencyId>UAH</currencyId>
     <categoryId>1088</categoryId>
-    <quantity_in_stock>301</quantity_in_stock>
+    <quantity_in_stock>297</quantity_in_stock>
     <picture>https://dsn.ua/content/images/20/prenatal-nutrients-120-tabs-31592065494104_+278b1c0827.jpg</picture>
     <picture>https://dsn.ua/content/images/20/prenatal-nutrients-120-tabs-80352104447573_+c2a055268d.jpg</picture>
     <picture>https://dsn.ua/content/images/20/prenatal-nutrients-120-tabs-51419481631930_+404c8c27d5.jpg</picture>
@@ -43284,7 +43284,7 @@
     <price>2717</price>
     <currencyId>UAH</currencyId>
     <categoryId>1143</categoryId>
-    <quantity_in_stock>580</quantity_in_stock>
+    <quantity_in_stock>579</quantity_in_stock>
     <picture>https://dsn.ua/content/images/44/inositol-1000mg-360-vcaps-74800548845639_+8845fe1976.jpg</picture>
     <picture>https://dsn.ua/content/images/44/inositol-1000mg-360-vcaps-55672190198930_+b479b3d324.jpg</picture>
     <vendorCode>2023-10-4280</vendorCode>
@@ -43694,7 +43694,7 @@
     <price>746</price>
     <currencyId>UAH</currencyId>
     <categoryId>1313</categoryId>
-    <quantity_in_stock>4091</quantity_in_stock>
+    <quantity_in_stock>4081</quantity_in_stock>
     <picture>https://dsn.ua/content/images/37/organic-4mushroom-complex-1000mg-60-vcaps-60276313683230_+1745c3f93d.jpg</picture>
     <picture>https://dsn.ua/content/images/37/organic-4mushroom-complex-1000mg-60-vcaps-75415250982990_+7a7a3accfe.jpg</picture>
     <picture>https://dsn.ua/content/images/37/organic-4mushroom-complex-1000mg-60-vcaps-86156802919357_+9ce759fcf7.jpg</picture>
@@ -43729,7 +43729,7 @@
     <price>2219</price>
     <currencyId>UAH</currencyId>
     <categoryId>1320</categoryId>
-    <quantity_in_stock>118</quantity_in_stock>
+    <quantity_in_stock>108</quantity_in_stock>
     <picture>https://dsn.ua/content/images/40/collagen-peptides-480g-vanilla-bean-80773253923747_+6579f30dd7.jpg</picture>
     <picture>https://dsn.ua/content/images/40/collagen-peptides-480g-vanilla-bean-77051449744639_+04be018061.jpg</picture>
     <vendorCode>2023-10-4393</vendorCode>
@@ -43746,7 +43746,7 @@
     <price>1150</price>
     <currencyId>UAH</currencyId>
     <categoryId>1320</categoryId>
-    <quantity_in_stock>488</quantity_in_stock>
+    <quantity_in_stock>487</quantity_in_stock>
     <picture>https://dsn.ua/content/images/41/collagen-beauty-complex-164g-unflavored-57468272274870_+a56a117964.jpg</picture>
     <picture>https://dsn.ua/content/images/41/collagen-beauty-complex-164g-unflavored-18556487535671_+715ac35a33.jpg</picture>
     <vendorCode>2023-10-4394</vendorCode>
@@ -43848,7 +43848,7 @@
     <price>1077</price>
     <currencyId>UAH</currencyId>
     <categoryId>1320</categoryId>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
     <picture>https://dsn.ua/content/images/47/vitamin-d3-2000iu-360-softgels-58488930435010_+a6591c8cdb.jpg</picture>
     <picture>https://dsn.ua/content/images/47/vitamin-d3-2000iu-360-softgels-21255206022789_+840d876d29.jpg</picture>
     <vendorCode>2023-10-4400</vendorCode>
@@ -44035,7 +44035,7 @@
     <price>504</price>
     <currencyId>UAH</currencyId>
     <categoryId>1181</categoryId>
-    <quantity_in_stock>23</quantity_in_stock>
+    <quantity_in_stock>16</quantity_in_stock>
     <picture>https://dsn.ua/content/images/8/hema-plex-60-chewable-tabs-68072601232631_+8bc3e3c4f1.jpg</picture>
     <picture>https://dsn.ua/content/images/8/hema-plex-60-chewable-tabs-65384822031289_+06634b5352.jpg</picture>
     <picture>https://dsn.ua/content/images/8/hema-plex-60-chewable-tabs-21513051179908_+8b3adaa7ab.jpg</picture>
@@ -45790,7 +45790,7 @@
     <price>889</price>
     <currencyId>UAH</currencyId>
     <categoryId>1168</categoryId>
-    <quantity_in_stock>1235</quantity_in_stock>
+    <quantity_in_stock>1234</quantity_in_stock>
     <picture>https://dsn.ua/content/images/47/magnesium-glycinate-120-tabs-57655957656730_+1b46347c20.jpg</picture>
     <picture>https://dsn.ua/content/images/47/magnesium-glycinate-120-tabs-55655396314765_+3898c1201e.jpg</picture>
     <vendorCode>2023-10-4633</vendorCode>
@@ -45807,7 +45807,7 @@
     <price>1482</price>
     <currencyId>UAH</currencyId>
     <categoryId>1168</categoryId>
-    <quantity_in_stock>216</quantity_in_stock>
+    <quantity_in_stock>217</quantity_in_stock>
     <picture>https://dsn.ua/content/images/48/magnesium-glycinate-180-tabsid-26090974962868_+fbefb091d1.jpg</picture>
     <picture>https://dsn.ua/content/images/48/magnesium-glycinate-180-tabsid-27874779516317_+061c2cd75e.jpg</picture>
     <vendorCode>2023-10-4634</vendorCode>
@@ -45841,7 +45841,7 @@
     <price>2571</price>
     <currencyId>UAH</currencyId>
     <categoryId>1097</categoryId>
-    <quantity_in_stock>20</quantity_in_stock>
+    <quantity_in_stock>19</quantity_in_stock>
     <picture>https://dsn.ua/content/images/1/100-platinum-whey-750g-strawberry-banan-77288931335821_+0dc2fc4264.jpg</picture>
     <picture>https://dsn.ua/content/images/1/100-platinum-whey-750g-strawberry-banan-13731920131403_+1d63064990.jpg</picture>
     <vendorCode>2023-10-4637</vendorCode>
@@ -46323,7 +46323,7 @@
     <price>2141</price>
     <currencyId>UAH</currencyId>
     <categoryId>1309</categoryId>
-    <quantity_in_stock>105</quantity_in_stock>
+    <quantity_in_stock>106</quantity_in_stock>
     <picture>https://dsn.ua/content/images/16/fertilaid-multivitamin-for-men-90-caps-45826703263668_+940de585c5.jpg</picture>
     <picture>https://dsn.ua/content/images/16/fertilaid-multivitamin-for-men-90-caps-24375606523428_+4747d739c3.jpg</picture>
     <picture>https://dsn.ua/content/images/16/fertilaid-multivitamin-for-men-90-caps-58986257369338_+2ad364e086.jpg</picture>
@@ -46378,7 +46378,7 @@
     <price>1380</price>
     <currencyId>UAH</currencyId>
     <categoryId>1309</categoryId>
-    <quantity_in_stock>808</quantity_in_stock>
+    <quantity_in_stock>802</quantity_in_stock>
     <picture>https://dsn.ua/content/images/19/myo-d-chiro-inositol-120-caps-78770715561703_+0588ac9fbc.jpg</picture>
     <picture>https://dsn.ua/content/images/19/myo-d-chiro-inositol-120-caps-27872858037437_+0d8abb718d.jpg</picture>
     <vendorCode>2023-10-4757</vendorCode>
@@ -46413,7 +46413,7 @@
     <price>1104</price>
     <currencyId>UAH</currencyId>
     <categoryId>1309</categoryId>
-    <quantity_in_stock>477</quantity_in_stock>
+    <quantity_in_stock>475</quantity_in_stock>
     <picture>https://dsn.ua/content/images/21/myo-inositol-120-caps-44393558484691_+3121854d43.png</picture>
     <picture>https://dsn.ua/content/images/21/myo-inositol-120-caps-74973460922025_+a639669c35.png</picture>
     <vendorCode>2023-10-4759</vendorCode>
@@ -46612,7 +46612,7 @@
     <price>1039</price>
     <currencyId>UAH</currencyId>
     <categoryId>1075</categoryId>
-    <quantity_in_stock>5</quantity_in_stock>
+    <quantity_in_stock>4</quantity_in_stock>
     <picture>https://dsn.ua/content/images/15/l-glutamine-1000g-pure-63133554793234_+f31d1ed06c.jpg</picture>
     <picture>https://dsn.ua/content/images/15/l-glutamine-1000g-pure-22827773953853_+e530a68548.jpg</picture>
     <vendorCode>2023-10-5055</vendorCode>
@@ -46785,7 +46785,7 @@
     <price>380</price>
     <currencyId>UAH</currencyId>
     <categoryId>1168</categoryId>
-    <quantity_in_stock>140</quantity_in_stock>
+    <quantity_in_stock>139</quantity_in_stock>
     <picture>https://dsn.ua/content/images/22/zinc-50-mg-100-tabs-43285988970408_+2310504691.jpg</picture>
     <picture>https://dsn.ua/content/images/22/zinc-50-mg-100-tabs-32446506959928_+109cad5900.jpg</picture>
     <vendorCode>2023-10-5115</vendorCode>
@@ -46853,7 +46853,7 @@
     <price>456</price>
     <currencyId>UAH</currencyId>
     <categoryId>1168</categoryId>
-    <quantity_in_stock>38</quantity_in_stock>
+    <quantity_in_stock>36</quantity_in_stock>
     <picture>https://dsn.ua/content/images/26/colostrum-650-mg-30-tabs-93340375516989_+ab6f83443f.jpg</picture>
     <picture>https://dsn.ua/content/images/26/colostrum-650-mg-30-tabs-58605977160678_+f07dfd2679.jpg</picture>
     <vendorCode>2023-10-5119</vendorCode>
@@ -46887,7 +46887,7 @@
     <price>891</price>
     <currencyId>UAH</currencyId>
     <categoryId>1168</categoryId>
-    <quantity_in_stock>698</quantity_in_stock>
+    <quantity_in_stock>697</quantity_in_stock>
     <picture>https://dsn.ua/content/images/28/magnesium-bis-glycinate-120-tabs-16777717800021_+fc8795521d.jpg</picture>
     <picture>https://dsn.ua/content/images/28/magnesium-bis-glycinate-120-tabs-40456357777966_+3aa155e1ae.jpg</picture>
     <vendorCode>2023-10-5121</vendorCode>
@@ -47194,7 +47194,7 @@
     <price>470</price>
     <currencyId>UAH</currencyId>
     <categoryId>1143</categoryId>
-    <quantity_in_stock>57</quantity_in_stock>
+    <quantity_in_stock>56</quantity_in_stock>
     <picture>https://dsn.ua/content/images/49/vitamin-d3-25-mcg-1000-iu-250-softgels-21598272133903_+5feb5b8bad.jpg</picture>
     <picture>https://dsn.ua/content/images/49/vitamin-d3-25-mcg-1000-iu-250-softgels-58885957864258_+db446fda3c.jpg</picture>
     <vendorCode>2023-10-5143</vendorCode>
@@ -47352,7 +47352,7 @@
     <price>217</price>
     <currencyId>UAH</currencyId>
     <categoryId>1097</categoryId>
-    <quantity_in_stock>90</quantity_in_stock>
+    <quantity_in_stock>89</quantity_in_stock>
     <picture>https://dsn.ua/content/images/22/shaker-with-blender-ball-500ml-cyan-72991229431211_+d58bef0b68.jpg</picture>
     <vendorCode>2023-10-5167</vendorCode>
     <vendor>VPLab</vendor>
@@ -47506,7 +47506,7 @@
     <price>662</price>
     <currencyId>UAH</currencyId>
     <categoryId>1154</categoryId>
-    <quantity_in_stock>115</quantity_in_stock>
+    <quantity_in_stock>113</quantity_in_stock>
     <picture>https://dsn.ua/content/images/5/gaba-l-theanine-stress-b-100-lozenges-67397690792410_+d340741d09.jpg</picture>
     <picture>https://dsn.ua/content/images/5/gaba-l-theanine-stress-b-100-lozenges-41298485190403_+b04b25d222.jpg</picture>
     <vendorCode>2023-10-5194</vendorCode>
@@ -49739,7 +49739,7 @@
     <price>1943</price>
     <currencyId>UAH</currencyId>
     <categoryId>1320</categoryId>
-    <quantity_in_stock>219</quantity_in_stock>
+    <quantity_in_stock>169</quantity_in_stock>
     <picture>https://dsn.ua/content/images/21/collagen-peptides-organic-matcha-288g-green-tea-47134373136583_+17a82b0885.jpg</picture>
     <picture>https://dsn.ua/content/images/21/collagen-peptides-organic-matcha-288g-green-tea-43452544768708_+1eb4d8a2fe.jpg</picture>
     <vendorCode>2023-10-5542</vendorCode>
@@ -50369,7 +50369,7 @@
     <price>387</price>
     <currencyId>UAH</currencyId>
     <categoryId>1186</categoryId>
-    <quantity_in_stock>22</quantity_in_stock>
+    <quantity_in_stock>21</quantity_in_stock>
     <picture>https://dsn.ua/content/images/41/collagen-hyaluron-60-capsid-83825357557311_+80b8a7585b.jpg</picture>
     <picture>https://dsn.ua/content/images/41/collagen-hyaluron-60-capsid-22313622376612_+8807ce8e4d.jpg</picture>
     <vendorCode>2023-10-5627</vendorCode>
@@ -50403,7 +50403,7 @@
     <price>1690</price>
     <currencyId>UAH</currencyId>
     <categoryId>1186</categoryId>
-    <quantity_in_stock>230</quantity_in_stock>
+    <quantity_in_stock>225</quantity_in_stock>
     <picture>https://dsn.ua/content/images/43/98223886031370_+c638682399.jpg</picture>
     <picture>https://dsn.ua/content/images/43/compact-whey-gold-1000g-banana-creamid-84602159404240_+46330059da.png</picture>
     <vendorCode>2023-10-5629</vendorCode>
@@ -50432,12 +50432,12 @@
     <param name="Категории">Сывороточный протеин</param>
     <param name="Штрихкод">5999105923596</param>
    </offer>
-   <offer id="30645" group_id="27413452" available="true">
+   <offer id="30645" group_id="27413452" available="">
     <url>https://dsn.ua/ru/compact-whey-gold-1000g-pistachio/30645/</url>
     <price>1690</price>
     <currencyId>UAH</currencyId>
     <categoryId>1186</categoryId>
-    <quantity_in_stock>5</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
     <picture>https://dsn.ua/content/images/46/92614430436568_+e42e04b9d1.jpg</picture>
     <picture>https://dsn.ua/content/images/46/compact-whey-gold-1000g-pistachioid-36368279878944_+30f503d5b5.png</picture>
     <vendorCode>2023-10-5633</vendorCode>
@@ -50606,7 +50606,7 @@
     <price>785</price>
     <currencyId>UAH</currencyId>
     <categoryId>1088</categoryId>
-    <quantity_in_stock>148</quantity_in_stock>
+    <quantity_in_stock>146</quantity_in_stock>
     <picture>https://dsn.ua/content/images/16/b-complex-50-100-vcaps-40661983906598_+d0d95c01a4.jpg</picture>
     <picture>https://dsn.ua/content/images/16/b-complex-50-100-vcaps-85552775517850_+471d2bfd45.jpg</picture>
     <vendorCode>2023-10-5653</vendorCode>
@@ -50743,7 +50743,7 @@
     <price>679</price>
     <currencyId>UAH</currencyId>
     <categoryId>1088</categoryId>
-    <quantity_in_stock>325</quantity_in_stock>
+    <quantity_in_stock>324</quantity_in_stock>
     <picture>https://dsn.ua/content/images/24/glycine-500mg-100-vcaps-16827320563601_+4ea18aa0ee.jpg</picture>
     <picture>https://dsn.ua/content/images/24/glycine-500mg-100-vcaps-24447413030271_+e87129d62a.jpg</picture>
     <vendorCode>100-49-7475370-20</vendorCode>
@@ -51104,7 +51104,7 @@
     <price>753</price>
     <currencyId>UAH</currencyId>
     <categoryId>1086</categoryId>
-    <quantity_in_stock>1669</quantity_in_stock>
+    <quantity_in_stock>1668</quantity_in_stock>
     <picture>https://dsn.ua/content/images/40/indole-3-carbinol-with-resveratrol-200mg-60-caps-16769966044598_+0177d5b854.jpg</picture>
     <picture>https://dsn.ua/content/images/40/indole-3-carbinol-with-resveratrol-200mg-60-caps-46039982723809_+d79de0c670.jpg</picture>
     <vendorCode>2023-10-5714</vendorCode>
@@ -51561,7 +51561,7 @@
     <price>888</price>
     <currencyId>UAH</currencyId>
     <categoryId>1317</categoryId>
-    <quantity_in_stock>186</quantity_in_stock>
+    <quantity_in_stock>173</quantity_in_stock>
     <picture>https://dsn.ua/content/images/32/inositol-750mg-100-vcaps-28666713022632_+f18cb93ab2.jpg</picture>
     <picture>https://dsn.ua/content/images/32/inositol-750mg-100-vcaps-95504464752122_+d1a5db153a.jpg</picture>
     <vendorCode>2023-10-5755</vendorCode>
@@ -52004,7 +52004,7 @@
     <price>352</price>
     <currencyId>UAH</currencyId>
     <categoryId>1094</categoryId>
-    <quantity_in_stock>11</quantity_in_stock>
+    <quantity_in_stock>10</quantity_in_stock>
     <picture>https://dsn.ua/content/images/38/papaya-enzyme-90-chewables-84684087738402_+cdc9dc50e1.jpg</picture>
     <picture>https://dsn.ua/content/images/38/papaya-enzyme-90-chewables-40752155789399_+a2efa43cf1.jpg</picture>
     <vendorCode>2023-10-5846</vendorCode>
@@ -52818,7 +52818,7 @@
     <price>1000</price>
     <currencyId>UAH</currencyId>
     <categoryId>1316</categoryId>
-    <quantity_in_stock>332</quantity_in_stock>
+    <quantity_in_stock>330</quantity_in_stock>
     <picture>https://dsn.ua/content/images/9/childrens-dha-119-ml-44076627092726_+2565f9562d.jpg</picture>
     <picture>https://dsn.ua/content/images/9/childrens-dha-119-ml-28141538248679_+1610cf81ef.jpg</picture>
     <vendorCode>2023-10-5939</vendorCode>
@@ -52835,7 +52835,7 @@
     <price>1118</price>
     <currencyId>UAH</currencyId>
     <categoryId>1316</categoryId>
-    <quantity_in_stock>144</quantity_in_stock>
+    <quantity_in_stock>143</quantity_in_stock>
     <picture>https://dsn.ua/content/images/10/nordic-omega-3-36-fishies-79525453680895_+f0ad07514f.jpg</picture>
     <picture>https://dsn.ua/content/images/10/nordic-omega-3-36-fishies-80650381219097_+681e572fcd.jpg</picture>
     <vendorCode>2023-10-5940</vendorCode>
@@ -53326,7 +53326,7 @@
     <price>2611</price>
     <currencyId>UAH</currencyId>
     <categoryId>1316</categoryId>
-    <quantity_in_stock>251</quantity_in_stock>
+    <quantity_in_stock>250</quantity_in_stock>
     <picture>https://dsn.ua/content/images/38/ultimate-omega-120-softgels-89129523465661_+8cd59fe7b9.jpg</picture>
     <picture>https://dsn.ua/content/images/38/ultimate-omega-120-softgels-79392058234394_+0e81a182b3.jpg</picture>
     <picture>https://dsn.ua/content/images/38/ultimate-omega-120-softgels-27387033445329_+38e9a21e17.jpg</picture>
@@ -53420,7 +53420,7 @@
     <price>1466</price>
     <currencyId>UAH</currencyId>
     <categoryId>1316</categoryId>
-    <quantity_in_stock>187</quantity_in_stock>
+    <quantity_in_stock>186</quantity_in_stock>
     <picture>https://dsn.ua/content/images/43/omega-3-237-ml-37075147232212_+516486b8dd.jpg</picture>
     <picture>https://dsn.ua/content/images/43/omega-3-237-ml-27116645203533_+e32afe43e2.jpg</picture>
     <vendorCode>2023-10-5973</vendorCode>
@@ -53751,7 +53751,7 @@
     <price>363</price>
     <currencyId>UAH</currencyId>
     <categoryId>1075</categoryId>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>9</quantity_in_stock>
     <picture>https://dsn.ua/content/images/28/sleep-powder-320g-57292999089051_+763d9e3d41.jpg</picture>
     <picture>https://dsn.ua/content/images/28/sleep-powder-320g-26862168701433_+caf9aa87c1.jpg</picture>
     <vendorCode>2023-10-6013</vendorCode>
@@ -54109,7 +54109,7 @@
     <price>1690</price>
     <currencyId>UAH</currencyId>
     <categoryId>1186</categoryId>
-    <quantity_in_stock>308</quantity_in_stock>
+    <quantity_in_stock>303</quantity_in_stock>
     <picture>https://dsn.ua/content/images/19/compact-whey-gold-1000g-strawberry-ice-creamid-73250740669342_+9d4bee4da8.jpg</picture>
     <picture>https://dsn.ua/content/images/19/compact-whey-gold-1000g-strawberry-ice-creamid-15222036181595_+30d241c71a.png</picture>
     <vendorCode>2023-10-6051</vendorCode>
@@ -54126,7 +54126,7 @@
     <price>1690</price>
     <currencyId>UAH</currencyId>
     <categoryId>1186</categoryId>
-    <quantity_in_stock>232</quantity_in_stock>
+    <quantity_in_stock>231</quantity_in_stock>
     <picture>https://dsn.ua/content/images/20/compact-whey-gold-1000g-triple-chocolateid-89539277974311_+ab2874e5da.jpg</picture>
     <picture>https://dsn.ua/content/images/20/compact-whey-gold-1000g-triple-chocolateid-41369094890965_+2542ded403.png</picture>
     <vendorCode>2023-10-6052</vendorCode>
@@ -54942,7 +54942,7 @@
     <price>371</price>
     <currencyId>UAH</currencyId>
     <categoryId>1168</categoryId>
-    <quantity_in_stock>167</quantity_in_stock>
+    <quantity_in_stock>166</quantity_in_stock>
     <picture>https://dsn.ua/content/images/1/vitamin-b-2-100-mg-100-tabs-79727064953076_+47afc973af.jpg</picture>
     <picture>https://dsn.ua/content/images/1/vitamin-b-2-100-mg-100-tabs-81419049660652_+b73567783e.jpg</picture>
     <vendorCode>2023-10-6134</vendorCode>
@@ -55027,7 +55027,7 @@
     <price>257</price>
     <currencyId>UAH</currencyId>
     <categoryId>1168</categoryId>
-    <quantity_in_stock>99</quantity_in_stock>
+    <quantity_in_stock>98</quantity_in_stock>
     <picture>https://dsn.ua/content/images/6/niacinamide-b-3-100-mg-100-tabs-75731711110242_+b0db31296f.jpg</picture>
     <picture>https://dsn.ua/content/images/6/niacinamide-b-3-100-mg-100-tabs-27153553360575_+d78b882848.jpg</picture>
     <vendorCode>2023-10-6139</vendorCode>
@@ -55129,7 +55129,7 @@
     <price>281</price>
     <currencyId>UAH</currencyId>
     <categoryId>1168</categoryId>
-    <quantity_in_stock>128</quantity_in_stock>
+    <quantity_in_stock>127</quantity_in_stock>
     <picture>https://dsn.ua/content/images/12/taurine-500-mg-60-tabs-17528388625887_+e942af01f1.jpg</picture>
     <picture>https://dsn.ua/content/images/12/taurine-500-mg-60-tabs-16239485575169_+9d21523117.jpg</picture>
     <vendorCode>2023-10-6145</vendorCode>
@@ -55146,7 +55146,7 @@
     <price>295</price>
     <currencyId>UAH</currencyId>
     <categoryId>1168</categoryId>
-    <quantity_in_stock>14</quantity_in_stock>
+    <quantity_in_stock>13</quantity_in_stock>
     <picture>https://dsn.ua/content/images/13/vitamin-k-500-mcg-100-tabs-46877459363256_+a1a4f31c2d.jpg</picture>
     <picture>https://dsn.ua/content/images/13/vitamin-k-500-mcg-100-tabs-21124292427362_+5df229b2ec.jpg</picture>
     <vendorCode>2023-10-6146</vendorCode>
@@ -55248,7 +55248,7 @@
     <price>324</price>
     <currencyId>UAH</currencyId>
     <categoryId>1168</categoryId>
-    <quantity_in_stock>130</quantity_in_stock>
+    <quantity_in_stock>128</quantity_in_stock>
     <picture>https://dsn.ua/content/images/19/taurine-1000-1000-mg-60-caps-54407073074615_+481121317d.jpg</picture>
     <picture>https://dsn.ua/content/images/19/taurine-1000-1000-mg-60-caps-59015384380781_+78c7cc8170.jpg</picture>
     <vendorCode>2023-10-6152</vendorCode>
@@ -55656,7 +55656,7 @@
     <price>1437</price>
     <currencyId>UAH</currencyId>
     <categoryId>1320</categoryId>
-    <quantity_in_stock>25</quantity_in_stock>
+    <quantity_in_stock>24</quantity_in_stock>
     <picture>https://dsn.ua/content/images/44/creatine-monohydrate-500gid-27967936706678_+1c608840df.jpg</picture>
     <picture>https://dsn.ua/content/images/44/creatine-monohydrate-500gid-99116547633419_+1f7fa656a4.jpg</picture>
     <vendorCode>2023-10-6178</vendorCode>
@@ -55707,7 +55707,7 @@
     <price>1078</price>
     <currencyId>UAH</currencyId>
     <categoryId>1320</categoryId>
-    <quantity_in_stock>8</quantity_in_stock>
+    <quantity_in_stock>7</quantity_in_stock>
     <picture>https://dsn.ua/content/images/47/tart-cherry-800mg-60-softgels-19387365865256_+784341e17f.jpg</picture>
     <picture>https://dsn.ua/content/images/47/tart-cherry-800mg-60-softgels-75473755034194_+5daf3b6b19.jpg</picture>
     <vendorCode>2023-10-6181</vendorCode>
@@ -58079,7 +58079,7 @@
     <price>456</price>
     <currencyId>UAH</currencyId>
     <categoryId>1168</categoryId>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
     <picture>https://dsn.ua/content/images/9/calcium-200-mg-100-tabs-83758024532603_+adb8197149.jpg</picture>
     <picture>https://dsn.ua/content/images/9/calcium-200-mg-100-tabs-89177306029519_+828eaba314.jpg</picture>
     <vendorCode>2023-10-6488</vendorCode>
@@ -58610,7 +58610,7 @@
     <price>647</price>
     <currencyId>UAH</currencyId>
     <categoryId>1308</categoryId>
-    <quantity_in_stock>736</quantity_in_stock>
+    <quantity_in_stock>734</quantity_in_stock>
     <picture>https://dsn.ua/content/images/17/lactase-enzyme-60-caps-43175031749368_+48e1d4b13f.jpg</picture>
     <picture>https://dsn.ua/content/images/17/lactase-enzyme-60-caps-26713419602013_+2437d6c354.jpg</picture>
     <vendorCode>2023-10-6540</vendorCode>
@@ -59035,7 +59035,7 @@
     <price>939</price>
     <currencyId>UAH</currencyId>
     <categoryId>1078</categoryId>
-    <quantity_in_stock>297</quantity_in_stock>
+    <quantity_in_stock>296</quantity_in_stock>
     <picture>https://dsn.ua/content/images/42/lipo-6-black-uc-60-liquid-capsid-14931679159258_+d01687fb9b.jpg</picture>
     <picture>https://dsn.ua/content/images/42/lipo-6-black-uc-60-liquid-capsid-87570558405963_+77505809ef.jpg</picture>
     <vendorCode>100-45-0922910-20</vendorCode>
@@ -59120,7 +59120,7 @@
     <price>3462</price>
     <currencyId>UAH</currencyId>
     <categoryId>1186</categoryId>
-    <quantity_in_stock>48</quantity_in_stock>
+    <quantity_in_stock>38</quantity_in_stock>
     <picture>https://dsn.ua/content/images/47/compact-whey-gold-2300g-strawberry-ice-creamid-19747055360288_+c915a463a3.jpg</picture>
     <picture>https://dsn.ua/content/images/47/compact-whey-gold-2300g-strawberry-ice-creamid-43622216579322_+72f21c6286.png</picture>
     <vendorCode>2023-10-6567</vendorCode>
@@ -59222,7 +59222,7 @@
     <price>840</price>
     <currencyId>UAH</currencyId>
     <categoryId>1182</categoryId>
-    <quantity_in_stock>25</quantity_in_stock>
+    <quantity_in_stock>24</quantity_in_stock>
     <picture>https://dsn.ua/content/images/3/yummy-12x55g-lemon-and-mojito-65163093160566_+5b2112be54.jpg</picture>
     <picture>https://dsn.ua/content/images/3/yummy-12x55g-lemon-and-mojito-44359916293304_+47fb30d067.jpg</picture>
     <vendorCode>2023-10-6573</vendorCode>
@@ -60724,7 +60724,7 @@
     <price>636</price>
     <currencyId>UAH</currencyId>
     <categoryId>1094</categoryId>
-    <quantity_in_stock>20</quantity_in_stock>
+    <quantity_in_stock>19</quantity_in_stock>
     <picture>https://dsn.ua/content/images/41/mega-multi-mineral-iron-free-100-caps-96635964964384_+3ad6104e9c.jpg</picture>
     <picture>https://dsn.ua/content/images/41/mega-multi-mineral-iron-free-100-caps-26400921495560_+7a3d2f35df.jpg</picture>
     <vendorCode>2023-10-6747</vendorCode>
@@ -60775,7 +60775,7 @@
     <price>1170</price>
     <currencyId>UAH</currencyId>
     <categoryId>1094</categoryId>
-    <quantity_in_stock>17</quantity_in_stock>
+    <quantity_in_stock>16</quantity_in_stock>
     <picture>https://dsn.ua/content/images/44/mega-mineral-multi-vitamin-120-caps-66025645471578_+c97e715a2c.jpg</picture>
     <picture>https://dsn.ua/content/images/44/mega-mineral-multi-vitamin-120-caps-54632671310761_+5ceca7eaac.jpg</picture>
     <vendorCode>2023-10-6750</vendorCode>
@@ -61336,7 +61336,7 @@
     <price>1476</price>
     <currencyId>UAH</currencyId>
     <categoryId>1094</categoryId>
-    <quantity_in_stock>5</quantity_in_stock>
+    <quantity_in_stock>4</quantity_in_stock>
     <picture>https://dsn.ua/content/images/31/liposomal-vitamin-c-500mg-100-vcaps-17586542115642_+e8b8bd3018.jpg</picture>
     <picture>https://dsn.ua/content/images/31/liposomal-vitamin-c-500mg-100-vcaps-35358847762685_+acaa7376bb.jpg</picture>
     <vendorCode>2023-10-6787</vendorCode>
@@ -61557,7 +61557,7 @@
     <price>475</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>13</quantity_in_stock>
+    <quantity_in_stock>12</quantity_in_stock>
     <picture>https://dsn.ua/content/images/12/mental-focus-oil-blend-30-ml-75294113990491_+7b93b4a447.jpg</picture>
     <picture>https://dsn.ua/content/images/12/mental-focus-oil-blend-30-ml-91745259994175_+e7609adbc1.jpg</picture>
     <picture>https://dsn.ua/content/images/12/mental-focus-oil-blend-30-ml-88523356609188_+f875fcb0a9.jpg</picture>
@@ -61756,7 +61756,7 @@
     <price>814</price>
     <currencyId>UAH</currencyId>
     <categoryId>1094</categoryId>
-    <quantity_in_stock>14</quantity_in_stock>
+    <quantity_in_stock>13</quantity_in_stock>
     <picture>https://dsn.ua/content/images/44/multidophilus-probiotic-12-strains-50-vcapsv-34167007717284_+652fec61e9.jpg</picture>
     <picture>https://dsn.ua/content/images/44/multidophilus-probiotic-12-strains-50-vcapsv-83791753457415_+3e5560e294.jpg</picture>
     <vendorCode>2023-10-6953</vendorCode>
@@ -62713,7 +62713,7 @@
     <price>767</price>
     <currencyId>UAH</currencyId>
     <categoryId>1154</categoryId>
-    <quantity_in_stock>625</quantity_in_stock>
+    <quantity_in_stock>623</quantity_in_stock>
     <picture>https://dsn.ua/content/images/42/chelated-magnesium-bisglycinate-180-tabs-13534254707727_+bd1650c8f7.jpg</picture>
     <picture>https://dsn.ua/content/images/42/chelated-magnesium-bisglycinate-180-tabs-16945508923463_+b58e48d69d.jpg</picture>
     <vendorCode>2023-10-7013</vendorCode>
@@ -62730,7 +62730,7 @@
     <price>734</price>
     <currencyId>UAH</currencyId>
     <categoryId>1094</categoryId>
-    <quantity_in_stock>124</quantity_in_stock>
+    <quantity_in_stock>123</quantity_in_stock>
     <picture>https://dsn.ua/content/images/43/vital-extracts-saffron-30-vcaps-64379376758956_+c69b995744.jpg</picture>
     <picture>https://dsn.ua/content/images/43/vital-extracts-saffron-30-vcaps-65477115584845_+8fc8397ea5.jpg</picture>
     <vendorCode>2023-10-7014</vendorCode>
@@ -62747,7 +62747,7 @@
     <price>775</price>
     <currencyId>UAH</currencyId>
     <categoryId>1094</categoryId>
-    <quantity_in_stock>12</quantity_in_stock>
+    <quantity_in_stock>11</quantity_in_stock>
     <picture>https://dsn.ua/content/images/44/moro-red-orange-400-mg-30-vcaps-27902470474383_+982b6a1299.jpg</picture>
     <picture>https://dsn.ua/content/images/44/moro-red-orange-400-mg-30-vcaps-52736061671939_+79b639d8cc.jpg</picture>
     <vendorCode>2023-10-7015</vendorCode>
@@ -63036,7 +63036,7 @@
     <price>381</price>
     <currencyId>UAH</currencyId>
     <categoryId>1154</categoryId>
-    <quantity_in_stock>52</quantity_in_stock>
+    <quantity_in_stock>51</quantity_in_stock>
     <picture>https://dsn.ua/content/images/1/magnesium-amino-acid-chelate-220mg-100-tabs-86367040777797_+59136fa8ac.jpg</picture>
     <picture>https://dsn.ua/content/images/1/magnesium-amino-acid-chelate-220mg-100-tabs-96419372982719_+352da4e50a.jpg</picture>
     <vendorCode>2023-10-7032</vendorCode>
@@ -63920,7 +63920,7 @@
     <price>648</price>
     <currencyId>UAH</currencyId>
     <categoryId>1179</categoryId>
-    <quantity_in_stock>33</quantity_in_stock>
+    <quantity_in_stock>32</quantity_in_stock>
     <picture>https://dsn.ua/content/images/30/training-band-55-80kg-green-74465992384735_+c5b644c18f.jpg</picture>
     <vendorCode>2023-10-7251</vendorCode>
     <vendor>Brave</vendor>
@@ -63936,7 +63936,7 @@
     <price>384</price>
     <currencyId>UAH</currencyId>
     <categoryId>1179</categoryId>
-    <quantity_in_stock>51</quantity_in_stock>
+    <quantity_in_stock>50</quantity_in_stock>
     <picture>https://dsn.ua/content/images/31/training-band-30-40kg-black-49122209993249_+2e8b3647ce.jpg</picture>
     <vendorCode>2023-10-7252</vendorCode>
     <vendor>Brave</vendor>
@@ -64632,7 +64632,7 @@
     <price>864</price>
     <currencyId>UAH</currencyId>
     <categoryId>1182</categoryId>
-    <quantity_in_stock>3</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
     <picture>https://dsn.ua/content/images/36/68049390115821_+69744f95cf.jpg</picture>
     <picture>https://dsn.ua/content/images/36/fitwin-12x60g-duo-chocolate-34254084703374_+d094823480.png</picture>
     <vendorCode>2023-10-7374</vendorCode>
@@ -64802,7 +64802,7 @@
     <price>438</price>
     <currencyId>UAH</currencyId>
     <categoryId>1056</categoryId>
-    <quantity_in_stock>17</quantity_in_stock>
+    <quantity_in_stock>16</quantity_in_stock>
     <picture>https://dsn.ua/content/images/26/taurine-500g-27489019046259_+8b7db77d96.png</picture>
     <picture>https://dsn.ua/content/images/26/taurine-500g-30070131410998_+36d33af04c.png</picture>
     <vendorCode>2023-10-7385</vendorCode>
@@ -64887,7 +64887,7 @@
     <price>1408</price>
     <currencyId>UAH</currencyId>
     <categoryId>1056</categoryId>
-    <quantity_in_stock>43</quantity_in_stock>
+    <quantity_in_stock>42</quantity_in_stock>
     <picture>https://dsn.ua/content/images/33/vegan-blend-1000g-vanilla-52373370749029_+143bdbd5f7.jpg</picture>
     <picture>https://dsn.ua/content/images/33/vegan-blend-1000g-vanilla-93195898215904_+edb1af6f21.png</picture>
     <vendorCode>2023-10-7392</vendorCode>
@@ -65348,7 +65348,7 @@
     <price>768</price>
     <currencyId>UAH</currencyId>
     <categoryId>1083</categoryId>
-    <quantity_in_stock>83</quantity_in_stock>
+    <quantity_in_stock>81</quantity_in_stock>
     <picture>https://dsn.ua/content/images/4/gainer-1000g-bananid-14058591222007_+08fb8f141a.png</picture>
     <picture>https://dsn.ua/content/images/4/gainer-1000g-bananid-49424656645274_+44c041be53.png</picture>
     <vendorCode>100-21-3358306-20</vendorCode>
@@ -65774,7 +65774,7 @@
     <price>768</price>
     <currencyId>UAH</currencyId>
     <categoryId>1182</categoryId>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
     <picture>https://dsn.ua/content/images/41/crunch-bar-12x50g-pear-and-caramel-64430429387967_+8c30367da4.jpg</picture>
     <picture>https://dsn.ua/content/images/41/crunch-bar-12x50g-pear-and-caramel-38255295860990_+596184492a.jpg</picture>
     <vendorCode>2023-10-7536</vendorCode>
@@ -65824,7 +65824,7 @@
     <price>895</price>
     <currencyId>UAH</currencyId>
     <categoryId>1308</categoryId>
-    <quantity_in_stock>44</quantity_in_stock>
+    <quantity_in_stock>43</quantity_in_stock>
     <picture>https://dsn.ua/content/images/47/biocoenzymated-active-b-complex-60-caps-83656404670683_+5a8462b479.jpg</picture>
     <picture>https://dsn.ua/content/images/47/biocoenzymated-active-b-complex-60-caps-29401473099911_+efc082b5ad.jpg</picture>
     <picture>https://dsn.ua/content/images/47/biocoenzymated-active-b-complex-60-caps-36831954083619_+b64f02c41d.jpg</picture>
@@ -66244,7 +66244,7 @@
     <price>308</price>
     <currencyId>UAH</currencyId>
     <categoryId>1075</categoryId>
-    <quantity_in_stock>51</quantity_in_stock>
+    <quantity_in_stock>50</quantity_in_stock>
     <picture>https://dsn.ua/content/images/7/b-complex-200-tabs-51005335595175_+497261c472.jpg</picture>
     <picture>https://dsn.ua/content/images/7/b-complex-200-tabs-12336096303861_+8f9988ffe5.jpg</picture>
     <vendorCode>2023-10-7611</vendorCode>
@@ -66273,12 +66273,12 @@
     <param name="Категории">Аминокислоты и их производные|Отдельные аминокислоты</param>
     <param name="Штрихкод">4829888003103</param>
    </offer>
-   <offer id="33358" group_id="30112452" available="true">
+   <offer id="33358" group_id="30112452" available="">
     <url>https://dsn.ua/ru/magnesium-bis-glycinate-250g/</url>
     <price>502</price>
     <currencyId>UAH</currencyId>
     <categoryId>1075</categoryId>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
     <picture>https://dsn.ua/content/images/9/magnesium-bis-glycinate-250g-14480388111795_+017449b513.jpg</picture>
     <picture>https://dsn.ua/content/images/9/magnesium-bis-glycinate-250g-30681176973569_+137fe0112f.jpg</picture>
     <vendorCode>2023-10-7613</vendorCode>
@@ -66856,7 +66856,7 @@
     <price>1331</price>
     <currencyId>UAH</currencyId>
     <categoryId>1094</categoryId>
-    <quantity_in_stock>12</quantity_in_stock>
+    <quantity_in_stock>10</quantity_in_stock>
     <picture>https://dsn.ua/content/images/13/akkermansia-postbiotic-30-vcaps-58219744420592_+cd8a9a23c7.jpg</picture>
     <picture>https://dsn.ua/content/images/13/akkermansia-postbiotic-30-vcaps-77722926822963_+b3bd48ab0e.jpg</picture>
     <vendorCode>2023-10-7778</vendorCode>
@@ -66907,7 +66907,7 @@
     <price>1764</price>
     <currencyId>UAH</currencyId>
     <categoryId>1083</categoryId>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
     <picture>https://dsn.ua/content/images/39/muscle-big-bar-30-10x100g-hazelnut-91338548027419_+24a9634bfb.jpg</picture>
     <picture>https://dsn.ua/content/images/39/muscle-big-bar-30-10x100g-hazelnut-96318584168674_+f312699e92.jpg</picture>
     <vendorCode>2023-10-7804</vendorCode>
@@ -67318,7 +67318,7 @@
     <price>1238</price>
     <currencyId>UAH</currencyId>
     <categoryId>1316</categoryId>
-    <quantity_in_stock>4</quantity_in_stock>
+    <quantity_in_stock>3</quantity_in_stock>
     <picture>https://dsn.ua/content/images/48/vitamin-d3-k2-60-gummies-32051036470201_+1632193a8b.jpg</picture>
     <picture>https://dsn.ua/content/images/48/vitamin-d3-k2-60-gummies-65297529643494_+cad74497b8.jpg</picture>
     <vendorCode>2023-10-7856</vendorCode>
@@ -68107,7 +68107,7 @@
     <price>900</price>
     <currencyId>UAH</currencyId>
     <categoryId>1083</categoryId>
-    <quantity_in_stock>60</quantity_in_stock>
+    <quantity_in_stock>58</quantity_in_stock>
     <picture>https://dsn.ua/content/images/15/dubai-bar-25-sugar-free-10kh50g-chocolate-66632689430220_+0ce0b1c148.jpg</picture>
     <picture>https://dsn.ua/content/images/15/dubai-bar-25-sugar-free-10kh50g-chocolate-63949289685181_+96490e4bd2.jpg</picture>
     <vendorCode>2024-11-0017</vendorCode>
@@ -68260,7 +68260,7 @@
     <price>500</price>
     <currencyId>UAH</currencyId>
     <categoryId>1182</categoryId>
-    <quantity_in_stock>4</quantity_in_stock>
+    <quantity_in_stock>3</quantity_in_stock>
     <picture>https://dsn.ua/content/images/43/show-box-protein-cookie-27-12x40g-double-choco-47338446095596_+68fa089175.jpg</picture>
     <picture>https://dsn.ua/content/images/43/show-box-protein-cookie-27-12x40g-double-choco-35098530585584_+86c4595c72.jpg</picture>
     <vendorCode>2024-11-0044</vendorCode>
@@ -68595,7 +68595,7 @@
     <price>497</price>
     <currencyId>UAH</currencyId>
     <categoryId>1097</categoryId>
-    <quantity_in_stock>134</quantity_in_stock>
+    <quantity_in_stock>128</quantity_in_stock>
     <picture>https://dsn.ua/content/images/50/vitamin-d3-4000iu-k2-60-vcaps-29664451866200_+f1e5059cc2.jpg</picture>
     <picture>https://dsn.ua/content/images/50/vitamin-d3-4000iu-k2-60-vcaps-79220957051685_+2abf322597.jpg</picture>
     <vendorCode>2024-11-0169</vendorCode>
@@ -69187,12 +69187,12 @@
     <param name="Категории">Winter Sale❄️|Сывороточный протеин</param>
     <param name="Штрихкод">5060751998488</param>
    </offer>
-   <offer id="34204" group_id="30953452" available="true">
+   <offer id="34204" group_id="30953452" available="">
     <url>https://dsn.ua/ru/gold-standard-100-whey-2016g-cookies-cream/</url>
     <price>6008</price>
     <currencyId>UAH</currencyId>
     <categoryId>1067</categoryId>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
     <picture>https://dsn.ua/content/images/5/gold-standard-100-whey-2016g-cookies-cream-73202552741179_+feefb0992e.jpg</picture>
     <picture>https://dsn.ua/content/images/5/gold-standard-100-whey-2016g-cookies-cream-21836778034566_+5391004df3.jpg</picture>
     <vendorCode>2024-11-0450</vendorCode>
@@ -69378,7 +69378,7 @@
     <price>92</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>1045</quantity_in_stock>
+    <quantity_in_stock>1044</quantity_in_stock>
     <picture>https://dsn.ua/content/images/50/xyliwhite-refreshmint-toothpaste-gel-1-oz-tubes-28g-91529389538968_+f0206cd562.jpg</picture>
     <picture>https://dsn.ua/content/images/50/xyliwhite-refreshmint-toothpaste-gel-1-oz-tubes-28g-68749022321270_+07668eb8b8.jpg</picture>
     <vendorCode>2024-11-0495</vendorCode>
@@ -69605,7 +69605,7 @@
     <price>471</price>
     <currencyId>UAH</currencyId>
     <categoryId>1313</categoryId>
-    <quantity_in_stock>3</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
     <picture>https://dsn.ua/content/images/37/shiitake-mushroom-1000-mg-60-vegcaps-poshkodzhena-kryshka-47121360490512_+65eaa3f3c4.png</picture>
     <picture>https://dsn.ua/content/images/37/shiitake-mushroom-1000-mg-60-vegcaps-poshkodzhena-kryshka-56305381905091_+27d313d0c7.png</picture>
     <picture>https://dsn.ua/content/images/37/shiitake-mushroom-1000-mg-60-vegcaps-poshkodzhena-kryshka-78405656603942_+dd98995adf.png</picture>
@@ -69767,7 +69767,7 @@
     <price>2148</price>
     <currencyId>UAH</currencyId>
     <categoryId>1310</categoryId>
-    <quantity_in_stock>62</quantity_in_stock>
+    <quantity_in_stock>61</quantity_in_stock>
     <picture>https://dsn.ua/content/images/12/collagen-peptides-200g-unflavored-87400487834981_+e1b002f1a8.jpg</picture>
     <picture>https://dsn.ua/content/images/12/collagen-peptides-200g-unflavored-97801054197454_+b74b4ba261.jpg</picture>
     <picture>https://dsn.ua/content/images/12/collagen-peptides-200g-unflavored-99451057728106_+d8a14fd631.jpg</picture>
@@ -70021,7 +70021,7 @@
     <price>622</price>
     <currencyId>UAH</currencyId>
     <categoryId>1072</categoryId>
-    <quantity_in_stock>1638</quantity_in_stock>
+    <quantity_in_stock>1630</quantity_in_stock>
     <picture>https://dsn.ua/content/images/13/magnesium-glycinate-90-tabs-95354782815753_+e5d48f1398.jpg</picture>
     <picture>https://dsn.ua/content/images/13/magnesium-glycinate-90-tabs-24534669148323_+a5edccf45a.jpg</picture>
     <vendorCode>2024-11-0627</vendorCode>
@@ -70204,7 +70204,7 @@
     <price>465</price>
     <currencyId>UAH</currencyId>
     <categoryId>1073</categoryId>
-    <quantity_in_stock>15</quantity_in_stock>
+    <quantity_in_stock>14</quantity_in_stock>
     <picture>https://dsn.ua/content/images/28/ginkgo-biloba-standardized-extract-120mg-100caps-poshkodzhena-banka-48226876739761_+041df0b7ae.jpeg</picture>
     <picture>https://dsn.ua/content/images/28/ginkgo-biloba-standardized-extract-120mg-100caps-poshkodzhena-banka-70025109572183_+afb4dd0e8a.png</picture>
     <vendorCode>2024-11-0698</vendorCode>
@@ -70305,7 +70305,7 @@
     <price>536</price>
     <currencyId>UAH</currencyId>
     <categoryId>1154</categoryId>
-    <quantity_in_stock>12</quantity_in_stock>
+    <quantity_in_stock>11</quantity_in_stock>
     <picture>https://dsn.ua/content/images/47/acidophilus-probiotic-5-60-vcaps-44971100384013_+d29f221917.jpg</picture>
     <picture>https://dsn.ua/content/images/47/acidophilus-probiotic-5-60-vcaps-44292971814375_+6f1b8bffd4.jpg</picture>
     <vendorCode>2024-11-0718</vendorCode>
@@ -70627,7 +70627,7 @@
     <price>873</price>
     <currencyId>UAH</currencyId>
     <categoryId>1182</categoryId>
-    <quantity_in_stock>15</quantity_in_stock>
+    <quantity_in_stock>13</quantity_in_stock>
     <picture>https://dsn.ua/content/images/42/titan-bar-9x85g-caramel-popcorn-49973944830281_+b9de0d394f.jpg</picture>
     <picture>https://dsn.ua/content/images/42/titan-bar-9x85g-caramel-popcorn-16844366122591_+06bce4c246.jpg</picture>
     <picture>https://dsn.ua/content/images/42/titan-bar-9x85g-caramel-popcorn-59733310675436_+db85bac66e.jpg</picture>
@@ -70645,7 +70645,7 @@
     <price>873</price>
     <currencyId>UAH</currencyId>
     <categoryId>1182</categoryId>
-    <quantity_in_stock>18</quantity_in_stock>
+    <quantity_in_stock>17</quantity_in_stock>
     <picture>https://dsn.ua/content/images/43/titan-bar-9x85g-butter-cookie-39415074681051_+94bc67710d.jpg</picture>
     <picture>https://dsn.ua/content/images/43/titan-bar-9x85g-butter-cookie-34238093513205_+8471b90ce2.jpg</picture>
     <picture>https://dsn.ua/content/images/43/titan-bar-9x85g-butter-cookie-85230639042778_+f9e473ce6f.jpg</picture>
@@ -70663,7 +70663,7 @@
     <price>873</price>
     <currencyId>UAH</currencyId>
     <categoryId>1182</categoryId>
-    <quantity_in_stock>41</quantity_in_stock>
+    <quantity_in_stock>40</quantity_in_stock>
     <picture>https://dsn.ua/content/images/44/titan-bar-9x85g-strawberry-banana-36186259201625_+e2971b621c.jpg</picture>
     <picture>https://dsn.ua/content/images/44/titan-bar-9x85g-strawberry-banana-66229953934477_+4eebe67728.jpg</picture>
     <picture>https://dsn.ua/content/images/44/titan-bar-9x85g-strawberry-banana-61561062934501_+75b259bc23.jpg</picture>
@@ -71420,7 +71420,7 @@
     <price>567</price>
     <currencyId>UAH</currencyId>
     <categoryId>1075</categoryId>
-    <quantity_in_stock>36</quantity_in_stock>
+    <quantity_in_stock>35</quantity_in_stock>
     <picture>https://dsn.ua/content/images/12/myo-inositol-200g-15668798281741_+cd76a95bbc.jpg</picture>
     <picture>https://dsn.ua/content/images/12/myo-inositol-200g-98820313255171_+177a895951.jpg</picture>
     <vendorCode>2024-11-0975</vendorCode>
@@ -71907,7 +71907,7 @@
     <price>1398</price>
     <currencyId>UAH</currencyId>
     <categoryId>1094</categoryId>
-    <quantity_in_stock>23</quantity_in_stock>
+    <quantity_in_stock>22</quantity_in_stock>
     <picture>https://dsn.ua/content/images/12/nmn-500-mg-60-vcaps-79785826878151_+f7a78136ef.png</picture>
     <picture>https://dsn.ua/content/images/12/nmn-500-mg-60-vcaps-92922220103225_+6954b44c19.png</picture>
     <vendorCode>2024-11-1036</vendorCode>
@@ -72044,7 +72044,7 @@
     <price>1242</price>
     <currencyId>UAH</currencyId>
     <categoryId>1094</categoryId>
-    <quantity_in_stock>16</quantity_in_stock>
+    <quantity_in_stock>15</quantity_in_stock>
     <picture>https://dsn.ua/content/images/20/liposomal-glutathione-500mg-60-vcaps-84691627070417_+f881c2ba4d.png</picture>
     <picture>https://dsn.ua/content/images/20/liposomal-glutathione-500mg-60-vcaps-11767032788258_+9d646e7f34.png</picture>
     <vendorCode>2024-11-1044</vendorCode>
@@ -72607,7 +72607,7 @@
     <price>31</price>
     <currencyId>UAH</currencyId>
     <categoryId>1186</categoryId>
-    <quantity_in_stock>145</quantity_in_stock>
+    <quantity_in_stock>143</quantity_in_stock>
     <picture>https://dsn.ua/content/images/39/creatine-monohydrate-41g-cherry-lime-96464946226766_+6075e7693c.png</picture>
     <picture>https://dsn.ua/content/images/39/creatine-monohydrate-41g-cherry-lime-80647722219862_+cebe4caad1.png</picture>
     <vendorCode>2024-11-1177</vendorCode>
@@ -72624,7 +72624,7 @@
     <price>31</price>
     <currencyId>UAH</currencyId>
     <categoryId>1186</categoryId>
-    <quantity_in_stock>152</quantity_in_stock>
+    <quantity_in_stock>150</quantity_in_stock>
     <picture>https://dsn.ua/content/images/40/creatine-monohydrate-41g-mango-22900682803342_+11315d2c50.png</picture>
     <picture>https://dsn.ua/content/images/40/creatine-monohydrate-41g-mango-58317724910562_+3da9250447.png</picture>
     <vendorCode>2024-11-1178</vendorCode>
@@ -73107,7 +73107,7 @@
     <price>756</price>
     <currencyId>UAH</currencyId>
     <categoryId>1083</categoryId>
-    <quantity_in_stock>15</quantity_in_stock>
+    <quantity_in_stock>14</quantity_in_stock>
     <picture>https://dsn.ua/content/images/2/filled-bar-27-10x50g-chocolate-vanilla-46759602340992_+c5548426d4.jpg</picture>
     <picture>https://dsn.ua/content/images/2/filled-bar-27-10x50g-chocolate-vanilla-87899283709597_+427a537fee.jpg</picture>
     <vendorCode>2024-11-1321</vendorCode>
@@ -73124,7 +73124,7 @@
     <price>756</price>
     <currencyId>UAH</currencyId>
     <categoryId>1083</categoryId>
-    <quantity_in_stock>7</quantity_in_stock>
+    <quantity_in_stock>6</quantity_in_stock>
     <picture>https://dsn.ua/content/images/3/filled-bar-27-10x50g-pistachio-raspberry-71552149373798_+e666686bc5.jpg</picture>
     <picture>https://dsn.ua/content/images/3/filled-bar-27-10x50g-pistachio-raspberry-25410230580854_+3d855d4664.jpg</picture>
     <vendorCode>2024-11-1322</vendorCode>
@@ -73141,7 +73141,7 @@
     <price>756</price>
     <currencyId>UAH</currencyId>
     <categoryId>1083</categoryId>
-    <quantity_in_stock>25</quantity_in_stock>
+    <quantity_in_stock>24</quantity_in_stock>
     <picture>https://dsn.ua/content/images/4/filled-bar-27-10x50g-chocolate-truffle-80485263505278_+dad34ce4f3.jpg</picture>
     <picture>https://dsn.ua/content/images/4/filled-bar-27-10x50g-chocolate-truffle-60969416994812_+6ee0bb50b1.jpg</picture>
     <vendorCode>2024-11-1323</vendorCode>
@@ -73158,7 +73158,7 @@
     <price>756</price>
     <currencyId>UAH</currencyId>
     <categoryId>1083</categoryId>
-    <quantity_in_stock>11</quantity_in_stock>
+    <quantity_in_stock>10</quantity_in_stock>
     <picture>https://dsn.ua/content/images/5/filled-bar-27-10x50g-pistachio-dubai-64632136102309_+e6b8f3c2b7.jpg</picture>
     <picture>https://dsn.ua/content/images/5/filled-bar-27-10x50g-pistachio-dubai-19248812155038_+80e76983fc.jpg</picture>
     <vendorCode>2024-11-1324</vendorCode>
@@ -73175,7 +73175,7 @@
     <price>756</price>
     <currencyId>UAH</currencyId>
     <categoryId>1083</categoryId>
-    <quantity_in_stock>6</quantity_in_stock>
+    <quantity_in_stock>5</quantity_in_stock>
     <picture>https://dsn.ua/content/images/6/filled-bar-27-10x50g-poire-belle-71385687846275_+e4ca29be7d.jpg</picture>
     <picture>https://dsn.ua/content/images/6/filled-bar-27-10x50g-poire-belle-11392761897011_+3d50690aa0.jpg</picture>
     <vendorCode>2024-11-1325</vendorCode>
@@ -73863,7 +73863,7 @@
     <price>620</price>
     <currencyId>UAH</currencyId>
     <categoryId>1088</categoryId>
-    <quantity_in_stock>146</quantity_in_stock>
+    <quantity_in_stock>143</quantity_in_stock>
     <picture>https://dsn.ua/content/images/31/folic-acid-400mcg-250-tab-do-05.27-19684044257560_+648e5d41dc.jpg</picture>
     <picture>https://dsn.ua/content/images/31/folic-acid-400mcg-250-tab-do-05.27-61695405821899_+8e2234f9ad.jpg</picture>
     <vendorCode>2024-11-1419</vendorCode>
@@ -73943,7 +73943,7 @@
     <price>423</price>
     <currencyId>UAH</currencyId>
     <categoryId>1313</categoryId>
-    <quantity_in_stock>2050</quantity_in_stock>
+    <quantity_in_stock>2048</quantity_in_stock>
     <picture>https://dsn.ua/content/images/36/lions-mane-mushroom-1000-mg-60-vegcaps-do-05.27-79313650216668_+5c5b67b896.png</picture>
     <picture>https://dsn.ua/content/images/36/lions-mane-mushroom-1000-mg-60-vegcaps-do-05.27-81285463286785_+01de2c83b2.png</picture>
     <picture>https://dsn.ua/content/images/36/lions-mane-mushroom-1000-mg-60-vegcaps-do-05.27-25446706300530_+e684710481.png</picture>
@@ -74393,7 +74393,7 @@
     <price>869</price>
     <currencyId>UAH</currencyId>
     <categoryId>1088</categoryId>
-    <quantity_in_stock>3</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
     <picture>https://dsn.ua/content/images/26/collagen-hyaluronic-acid-complex-30-tabs-do-05.27-73425936128845_+ad58d93d49.jpg</picture>
     <picture>https://dsn.ua/content/images/26/collagen-hyaluronic-acid-complex-30-tabs-do-05.27-91624671523740_+c6c3c2cb2e.jpg</picture>
     <vendorCode>2024-11-1473</vendorCode>
@@ -74425,7 +74425,7 @@
     <price>423</price>
     <currencyId>UAH</currencyId>
     <categoryId>1313</categoryId>
-    <quantity_in_stock>2999</quantity_in_stock>
+    <quantity_in_stock>2995</quantity_in_stock>
     <picture>https://dsn.ua/content/images/28/cordyceps-mushroom-1000-mg-60-vegcaps-do-06.27-96316044105303_+e403b75697.png</picture>
     <picture>https://dsn.ua/content/images/28/cordyceps-mushroom-1000-mg-60-vegcaps-do-06.27-35870327795635_+3e04a13b13.png</picture>
     <picture>https://dsn.ua/content/images/28/cordyceps-mushroom-1000-mg-60-vegcaps-do-06.27-90497741782235_+1d6b204261.png</picture>
@@ -74474,7 +74474,7 @@
     <price>219</price>
     <currencyId>UAH</currencyId>
     <categoryId>1086</categoryId>
-    <quantity_in_stock>502</quantity_in_stock>
+    <quantity_in_stock>501</quantity_in_stock>
     <picture>https://dsn.ua/content/images/31/full-spectrum-gymnema-sylvestre-leaf-400-mg-100caps-do-06.27-52631416725670_+0004695837.jpg</picture>
     <picture>https://dsn.ua/content/images/31/full-spectrum-gymnema-sylvestre-leaf-400-mg-100caps-do-06.27-34381320318114_+f664b97b4f.png</picture>
     <vendorCode>2024-11-1483</vendorCode>
@@ -75080,12 +75080,12 @@
     <description_ua>&lt;p&gt;&lt;strong&gt;Made with Pectin - 60 Gummies&lt;/strong&gt; &amp;mdash; продукт у порошковій формі. При виборі зручно орієнтуватися на склад, розмір порції та кількість продукту в упаковці. Формат дає змогу відміряти порції відповідно до рекомендацій на етикетці.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Склад та особливості&lt;/strong&gt;&lt;/p&gt;    &lt;ul&gt;   &lt;li&gt;Мультивітаміни для дітей Alive!&lt;/li&gt;   &lt;li&gt;Цей продукт містить 15 важливих вітамінів та мікроелементів.&lt;/li&gt;   &lt;li&gt;Включає порошкові суміші Orchard Fruits&amp;trade; і Garden Veggies&amp;trade; (100 мг у 2 жувальних цукерках (гуммі)).&lt;/li&gt;   &lt;li&gt;Не містить глютену, молочних продуктів та інших алергенів.&lt;/li&gt;   &lt;li&gt;В упаковці 60 жувальних цукерків (гуммі).&lt;/li&gt;  &lt;/ul&gt;    &lt;p&gt;&lt;strong&gt;Спосіб застосування&lt;/strong&gt;&lt;/p&gt;    &lt;p&gt;Спосіб застосування: Рекомендується дітям у віці 2&amp;ndash;3 років приймати по 1 жувальній цукерці (гуммі) щодня, а дітям від 4 років - по 2 жувальні цукерки (гуммі) щодня під час їжі.&lt;/p&gt;  </description_ua>
     <param name="Категории">Уценка</param>
    </offer>
-   <offer id="35070" group_id="31818452" available="true">
+   <offer id="35070" group_id="31818452" available="">
     <url>https://dsn.ua/ru/4mushroom-complex-1000-mg-60-vegcaps-do-06.27/</url>
     <price>470</price>
     <currencyId>UAH</currencyId>
     <categoryId>1313</categoryId>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
     <picture>https://dsn.ua/content/images/21/4mushroom-complex-1000-mg-60-vegcaps-do-06.27-31234150099765_+9a83c36b4a.jpg</picture>
     <picture>https://dsn.ua/content/images/21/4mushroom-complex-1000-mg-60-vegcaps-do-06.27-64493445016605_+410d92db96.jpg</picture>
     <picture>https://dsn.ua/content/images/21/4mushroom-complex-1000-mg-60-vegcaps-do-06.27-47323523220202_+938ca00158.jpg</picture>
